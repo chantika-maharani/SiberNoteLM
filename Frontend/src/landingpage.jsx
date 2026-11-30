@@ -226,9 +226,6 @@ export function LandingPage({ onNavigateLogin, onNavigateRegister }) {
             <div className="landing-grid-3">
               {features.map((feat) => (
                 <article key={feat.title} className="landing-card landing-card--feature">
-                  <div className="landing-feature-icon" aria-hidden="true">
-                    {feat.icon}
-                  </div>
                   <h3 className="landing-card-title">{feat.title}</h3>
                   <p className="landing-card-desc">{feat.desc}</p>
                 </article>

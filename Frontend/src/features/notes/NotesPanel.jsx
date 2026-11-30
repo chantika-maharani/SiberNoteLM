@@ -2,7 +2,7 @@
 // Modul mandiri: hanya bergantung pada ./api. Gayanya ada di bagian "Panel Catatan" di style.css.
 // Ikon diberikan lewat prop `icons` supaya sama dengan ikon di App.jsx.
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ApiError, getNotes, createNote, updateNote, deleteNote } from "./api";
+import { ApiError, getNotes, createNote, updateNote, deleteNote } from "../../api";
 
 const MSG_NOTE_NOT_FOUND = "Catatan tidak ditemukan atau sudah dihapus.";
 const MSG_NOTE_TITLE_INVALID = "Judul catatan wajib diisi (1–100 karakter)";
