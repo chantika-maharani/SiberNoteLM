@@ -13,6 +13,15 @@ import { createModuleLogger } from "../config/logger.js";
 
 const notebookLogger = createModuleLogger("notebook");
 
+/**
+ * Buat notebook baru untuk user yang sedang login.
+ *
+ * Membutuhkan `authenticate` middleware (`req.userId`).
+ * Body: `{ title, description }`
+ * - Sukses 201 mengembalikan objek `notebook`.
+ *
+ * Route: POST /notebooks
+ */
 export const createNotebook = async (req: Request, res: Response) => {
   try {
     const { title, description } = req.body;
@@ -45,6 +54,19 @@ export const createNotebook = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Ambil daftar notebook milik user yang sedang login (paginated).
+ *
+ * Query:
+ * - `page` (opsional, default 1) — halaman, bilangan bulat ≥ 1
+ * - `sortBy` (opsional) — `"title"` untuk sort A–Z; selain itu sort `createdAt` terbaru
+ * - `title` (opsional) — filter judul case-insensitive (regex)
+ *
+ * Urutan default: pinned dulu (`isPinned: -1`), lalu sesuai `sortBy`.
+ * Limit tetap 10 per halaman. Virtual `jumlah_sumber` ikut di-populate.
+ *
+ * Route: GET /notebooks
+ */
 export const getAllNotebookUser = async (req: Request, res: Response) => {
   try {
     const userId = req.userId;
@@ -131,6 +153,17 @@ export const getAllNotebookUser = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Hapus notebook beserta semua data terkait (cascade).
+ *
+ * Params: `notebookId`
+ * Cascade yang dihapus:
+ * - File fisik dokumen di disk
+ * - Chunks, Documents, Notes, Messages, TableOfContents
+ * - Dokumen notebook itu sendiri
+ *
+ * Route: DELETE /notebooks/:notebookId
+ */
 export const deleteNotebook = async (req: Request, res: Response) => {
   try {
     const { notebookId } = req.params;
@@ -191,6 +224,15 @@ export const deleteNotebook = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Ambil detail satu notebook beserta notes dan documents-nya.
+ *
+ * Params: `notebookId`
+ * - Gagal 404 jika notebook tidak ditemukan.
+ * - Sukses 200 mengembalikan `{ notebook, notes, documents }`.
+ *
+ * Route: GET /notebooks/:notebookId
+ */
 export const getNotebookById = async (req: Request, res: Response) => {
   try {
     const { notebookId } = req.params;
@@ -229,6 +271,14 @@ export const getNotebookById = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Pin / unpin notebook.
+ *
+ * Params: `notebookId`
+ * Body: `{ pinned: boolean }` — disimpan ke field `isPinned`.
+ *
+ * Route: PATCH /notebooks/:notebookId/pin
+ */
 export const pinNotebook = async (req: Request, res: Response) => {
   try {
     const { notebookId } = req.params;
@@ -268,6 +318,14 @@ export const pinNotebook = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Update judul dan/atau deskripsi notebook.
+ *
+ * Params: `notebookId`
+ * Body: `{ title?, description? }` — field yang diisi saja yang diubah.
+ *
+ * Route: PUT /notebooks/:notebookId
+ */
 export const updateNotebook = async (req: Request, res: Response) => {
   try {
     const { notebookId } = req.params;

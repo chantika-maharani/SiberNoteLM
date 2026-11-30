@@ -5,6 +5,15 @@ import { createModuleLogger } from "../config/logger.js";
 
 const noteLogger = createModuleLogger("note");
 
+/**
+ * Buat note baru di dalam notebook.
+ *
+ * Params: `notebookId`
+ * Body: `{ title, content }`
+ * - Sukses 201 mengembalikan objek `note`.
+ *
+ * Route: POST /notes/:notebookId
+ */
 export const createNote = async (req:Request, res:Response) => {
     try {
         const { notebookId } = req.params
@@ -21,6 +30,13 @@ export const createNote = async (req:Request, res:Response) => {
     }
 }
 
+/**
+ * Ambil semua note milik suatu notebook.
+ *
+ * Params: `notebookId`
+ *
+ * Route: GET /notes/:notebookId/all
+ */
 export const getAllNoteByNotebookId = async (req:Request, res:Response) => {
     try {
         const { notebookId } = req.params
@@ -36,6 +52,14 @@ export const getAllNoteByNotebookId = async (req:Request, res:Response) => {
     }
 }
 
+/**
+ * Hapus note berdasarkan ID.
+ *
+ * Params: `notebookId`, `noteId`
+ * - Gagal 404 jika note tidak ditemukan.
+ *
+ * Route: DELETE /notes/:notebookId/:noteId
+ */
 export const deleteNote = async (req: Request, res: Response) => {
     try {
         const { noteId } = req.params
@@ -55,6 +79,14 @@ export const deleteNote = async (req: Request, res: Response) => {
     }
 }
 
+/**
+ * Ambil satu note berdasarkan ID.
+ *
+ * Params: `notebookId`, `noteId`
+ * - Gagal 404 jika note tidak ditemukan.
+ *
+ * Route: GET /notes/:notebookId/:noteId
+ */
 export const getNoteById = async(req: Request, res: Response)=>{
     try {
         const { noteId } = req.params
@@ -73,6 +105,14 @@ export const getNoteById = async(req: Request, res: Response)=>{
     }
 }
 
+/**
+ * Update judul dan/atau konten note.
+ *
+ * Params: `notebookId`, `noteId`
+ * Body: `{ title?, content? }` — field yang diisi saja yang diubah.
+ *
+ * Route: PUT /notes/:notebookId/:noteId
+ */
 export const updateNote = async (req: Request, res: Response) => {
     try {
         const { noteId } = req.params
