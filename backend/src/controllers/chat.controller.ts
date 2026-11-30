@@ -13,12 +13,82 @@ import { createModuleLogger, extractSafeError } from "../config/logger.js"
 
 const ragLogger = createModuleLogger("rag")
 const summaryLogger = createModuleLogger("summary")
-const SUMMARY_MODEL_NAME = "gemini-3.5-flash"
 
-// ─── INISIALISASI MODEL LLM ──────────────────────────────────────────────────
-// Inisialisasi Google Generative AI khusus untuk pembuatan ringkasan (summary)
+// ─── INISIALISASI MODEL SUMMARY ───────────────────────────────────────────────
+
+// ── Opsi 1: Google Gemini (default) ──────────────────────────────────────────
+const SUMMARY_MODEL_NAME = "gemini-3.5-flash"
+const SUMMARY_PROVIDER = "google-gemini"
 const summaryGenAI = new GoogleGenerativeAI(envVariable.GEMINI_MODEL)
-const summaryModel = summaryGenAI.getGenerativeModel({ model: "gemini-3.5-flash" })
+const summaryModel = summaryGenAI.getGenerativeModel({ model: SUMMARY_MODEL_NAME })
+
+// ── Opsi 2: AIport (alternatif kalau Gemini limit/down) ──────────────────────
+// Aktifkan dengan mengganti generateSummaryContent di bawah ke generateSummaryContentViaAIport
+const AIPORT_SUMMARY_BASE_URL = "https://aiport.id/v1"
+const AIPORT_SUMMARY_MODEL_NAME = "deepseek-v4-flash"
+const AIPORT_SUMMARY_PROVIDER = "aiport"
+
+/**
+ * Generate ringkasan via Google Gemini (stateless, tanpa history).
+ */
+const generateSummaryContentViaGemini = async (prompt: string): Promise<{ text: string; usage?: object | undefined }> => {
+    const result = await summaryModel.generateContent(prompt)
+    const usage = result.response.usageMetadata
+    return {
+        text: result.response.text(),
+        ...(usage !== undefined ? { usage } : {}),
+    }
+}
+
+/**
+ * Generate ringkasan via AIport (stateless, tanpa history).
+ * Gunakan ini jika Gemini sedang limit/down.
+ */
+const generateSummaryContentViaAIport = async (prompt: string): Promise<{ text: string; usage?: object | undefined }> => {
+    const res = await fetch(`${AIPORT_SUMMARY_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${envVariable.AIPORT_API_KEY}`,
+        },
+        body: JSON.stringify({
+            model: AIPORT_SUMMARY_MODEL_NAME,
+            messages: [{ role: "user", content: prompt }],
+        }),
+    })
+
+    if (!res.ok) {
+        const errBody = await res.text()
+        throw new Error(`AIport summary error ${res.status}: ${errBody}`)
+    }
+
+    const data = await res.json() as {
+        choices: { message: { content: string } }[]
+        usage?: object
+    }
+
+    return {
+        text: data.choices[0]?.message?.content ?? "",
+        ...(data.usage !== undefined ? { usage: data.usage } : {}),
+    }
+}
+
+// ─── SWITCH PROVIDER SUMMARY DI SINI ─────────────────────────────────────────
+// Aktifkan salah satu. Comment yang tidak dipakai.
+//
+// Opsi 1 — Google Gemini (default):
+// const generateSummaryContent = generateSummaryContentViaGemini
+//
+// Opsi 2 — AIport (alternatif kalau Gemini limit/down):
+const generateSummaryContent = generateSummaryContentViaAIport
+
+// Nama provider & model aktif untuk logging (otomatis ikut switch di atas)
+const activeSummaryProvider = generateSummaryContent === generateSummaryContentViaGemini
+    ? SUMMARY_PROVIDER
+    : AIPORT_SUMMARY_PROVIDER
+const activeSummaryModel = generateSummaryContent === generateSummaryContentViaGemini
+    ? SUMMARY_MODEL_NAME
+    : AIPORT_SUMMARY_MODEL_NAME
 
 // ─── KONFIGURASI HYPERPARAMETER CHAT & RAG ──────────────────────────────────
 // Batas riwayat percakapan sebelumnya yang dikirim ke LLM (multi-turn context)
@@ -431,13 +501,14 @@ export const createChapterSummary = async (req: Request, res: Response) => {
             rawChunks,
         )
 
-        // 6. Generate ringkasan dengan Gemini (stateless tanpa history percakapan)
+        // 6. Generate ringkasan (stateless tanpa history percakapan)
+        // Provider aktif dikontrol oleh switch generateSummaryContent di bagian atas file
         const llmStartedAt = Date.now()
         summaryLogger.info(
             {
                 event: "ai.generation.started",
-                provider: "google-gemini",
-                model: SUMMARY_MODEL_NAME,
+                provider: activeSummaryProvider,
+                model: activeSummaryModel,
                 operation: "chapter_summary",
                 notebookId,
                 documentId,
@@ -447,17 +518,16 @@ export const createChapterSummary = async (req: Request, res: Response) => {
 
         let responseText: string
         try {
-            const result = await summaryModel.generateContent(summaryPrompt)
-            responseText = result.response.text()
-            const usageMetadata = result.response.usageMetadata
+            const summaryResult = await generateSummaryContent(summaryPrompt)
+            responseText = summaryResult.text
             summaryLogger.info(
                 {
                     event: "ai.generation.completed",
-                    provider: "google-gemini",
-                    model: SUMMARY_MODEL_NAME,
+                    provider: activeSummaryProvider,
+                    model: activeSummaryModel,
                     operation: "chapter_summary",
                     durationMs: Date.now() - llmStartedAt,
-                    ...(usageMetadata ? { tokenUsage: usageMetadata } : {}),
+                    ...(summaryResult.usage ? { tokenUsage: summaryResult.usage } : {}),
                 },
                 "LLM summary generation completed",
             )
@@ -466,8 +536,8 @@ export const createChapterSummary = async (req: Request, res: Response) => {
             summaryLogger.error(
                 {
                     event: "ai.generation.failed",
-                    provider: "google-gemini",
-                    model: SUMMARY_MODEL_NAME,
+                    provider: activeSummaryProvider,
+                    model: activeSummaryModel,
                     operation: "chapter_summary",
                     durationMs: Date.now() - llmStartedAt,
                     errorCategory: safeErr.errorCategory,
