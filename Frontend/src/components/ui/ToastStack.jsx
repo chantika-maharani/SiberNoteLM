@@ -16,17 +16,15 @@ export function Toast({ toast, onDismiss }) {
       className={`toast${isSuccess ? " toast--success" : ""}`}
       role={isSuccess ? "status" : "alert"}
     >
-      {/* Ikon peringatan hanya untuk toast error */}
-      {!isSuccess && <span className="toast-icon" aria-hidden="true">⚠️</span>}
       <span>{toast.message}</span>
     </div>
   );
 }
 
-export function ToastStack({ toasts, onDismiss }) {
+export function ToastStack({ toasts, onDismiss, className = "" }) {
   if (!toasts.length) return null;
   return (
-    <div className="toast-stack">
+    <div className={`toast-stack ${className}`.trim()}>
       {toasts.map((t) => (
         <Toast key={t.id} toast={t} onDismiss={onDismiss} />
       ))}
