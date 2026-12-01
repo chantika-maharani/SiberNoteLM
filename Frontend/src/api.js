@@ -4,6 +4,7 @@ const BASE_URL = (import.meta.env.VITE_API_BASE_URL || "http://localhost:8080").
 const TIMEOUT_MS = 15000;
 const UPLOAD_TIMEOUT_MS = 5 * 60 * 1000;
 const REFRESH_TOKEN_KEY = "sibernotelm_refresh_token";
+const CONNECTION_ERROR_MESSAGE = "koneksi terputus. Silahkan periksa jaringan internet anda";
 
 export class ApiError extends Error {
   constructor(message, status = 0, fieldErrors = null) {
@@ -63,7 +64,7 @@ function refreshOnce() {
 async function request(path, { method = "GET", body, accessToken, isRetry = false } = {}) {
   // Cek koneksi internet sebelum mengirim request
   if (typeof navigator !== "undefined" && !navigator.onLine) {
-    throw new ApiError("Koneksi terputus. Silakan periksa jaringan internet Anda.", 0);
+    throw new ApiError(CONNECTION_ERROR_MESSAGE, 0);
   }
 
   const controller = new AbortController();
@@ -85,11 +86,10 @@ async function request(path, { method = "GET", body, accessToken, isRetry = fals
       signal: controller.signal,
     });
   } catch (err) {
-    // FIX: Lempar ApiError saat fetch gagal/offline, JANGAN return " "
     if (err.name === "AbortError") {
       throw new ApiError("Waktu permintaan habis (timeout). Coba lagi.", 0);
     }
-    throw new ApiError("Gagal terhubung ke server. Periksa koneksi internet Anda.", 0);
+    throw new ApiError(CONNECTION_ERROR_MESSAGE, 0);
   } finally {
     clearTimeout(timer);
   }

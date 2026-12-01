@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { login, register, saveRefreshToken } from "../api";
 import { ButtonSpinner, ErrorSummary, Field, PasswordInput, TextInput } from "../components/ui/primitives";
+import { ToastStack } from "../components/ui/ToastStack";
+import { useToasts } from "../hooks/useToasts";
 import { mapFieldErrors } from "../utils/apiErrors";
 import { EMAIL_RE, validatePassword, validateUsername } from "../utils/validation";
 
@@ -23,6 +25,7 @@ export function LoginPage({ goRegister, notice, onLoginSuccess }) {
   const [errors, setErrors] = useState({});
   const [apiError, setApiError] = useState("");
   const [loading, setLoading] = useState(false);
+  const { toasts, notify, dismiss } = useToasts();
 
   // Kotak di bawah judul "Login" HANYA muncul saat apiError terisi ("Email atau password salah")
   const errorMessages = apiError ? [apiError] : [];
@@ -63,9 +66,12 @@ export function LoginPage({ goRegister, notice, onLoginSuccess }) {
       saveRefreshToken(data.refreshToken);
       onLoginSuccess(data.accessToken);
     } catch (err) {
-      // Kredensial tidak cocok dari BE -> tampil di bawah judul "Login", kosongkan error kolom
       setErrors({});
-      setApiError("Email atau password salah");
+      if (err?.status === 0) {
+        notify(err.message);
+      } else {
+        setApiError("Email atau password salah");
+      }
     } finally {
       setLoading(false);
     }
@@ -117,6 +123,11 @@ export function LoginPage({ goRegister, notice, onLoginSuccess }) {
           Register
         </button>
       </p>
+      <ToastStack
+        toasts={toasts}
+        onDismiss={dismiss}
+        className="toast-stack--below-header"
+      />
     </main>
   );
 }
@@ -149,6 +160,7 @@ export function RegisterPage({ goLogin, onRegistered }) {
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState({});
   const [loading, setLoading] = useState(false);
+  const { toasts, notify, dismiss } = useToasts();
 
   function update(e) {
     const { name, value } = e.target;
@@ -199,6 +211,11 @@ export function RegisterPage({ goLogin, onRegistered }) {
       });
       onRegistered();
     } catch (err) {
+      if (err?.status === 0) {
+        notify(err.message);
+        return;
+      }
+
       // Skenario 3: Tangani error dari server ("username sudah terdaftar" / "email sudah terdaftar")
       const serverFieldErrors = mapFieldErrors(err);
       const nextServerErrors = {};
@@ -303,6 +320,11 @@ export function RegisterPage({ goLogin, onRegistered }) {
           Login
         </button>
       </p>
+      <ToastStack
+        toasts={toasts}
+        onDismiss={dismiss}
+        className="toast-stack--below-header"
+      />
     </main>
   );
 }
