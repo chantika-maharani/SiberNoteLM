@@ -7,8 +7,23 @@ import type { FlashcardDocument } from "../services/flashcard.js"
 import { createModuleLogger } from "../config/logger.js"
 
 const flashcardLogger = createModuleLogger("flashcard")
+
+/** Jumlah kartu flashcard yang diizinkan: 3, 5, 7, atau 10. */
 const ALLOWED_COUNTS = [3, 5, 7, 10]
 
+/**
+ * Generate flashcard dari dokumen yang sudah selesai diproses di notebook.
+ *
+ * Membutuhkan `authenticate` middleware (`req.userId`).
+ * Params: `notebookId`
+ * Body: `{ documentIds: string[], count: number }`
+ * - `count` harus salah satu dari `ALLOWED_COUNTS` (3 | 5 | 7 | 10).
+ * - Hanya dokumen dengan `parseStatus: "done"` yang dipakai.
+ * - Maksimal `count` dokumen diambil (slice dari hasil query).
+ * - Gagal 422 jika belum ada dokumen siap diproses.
+ *
+ * Route: POST /notebooks/:notebookId/flashcards
+ */
 export const getFlashcards = async (req: Request, res: Response) => {
     const startedAt = Date.now()
     try {

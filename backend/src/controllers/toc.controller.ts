@@ -9,6 +9,10 @@ import { createModuleLogger } from "../config/logger.js"
 
 const tocLogger = createModuleLogger("toc")
 
+/**
+ * Ambil dokumen notebook yang sudah siap (`parseStatus: "done"`)
+ * dalam format yang dibutuhkan service ToC.
+ */
 const getReadyDocuments = async (notebookId: string): Promise<TocDocument[]> => {
     const docs = await Document.find({ notebookId, parseStatus: "done" })
         .select("_id title totalPages")
@@ -21,6 +25,12 @@ const getReadyDocuments = async (notebookId: string): Promise<TocDocument[]> => 
     }))
 }
 
+/**
+ * Generate Table of Contents via LLM lalu upsert ke DB.
+ *
+ * - Throw `"422"` jika belum ada dokumen siap diproses.
+ * - Hasil chapters disimpan (upsert) ke collection `tableofcontents`.
+ */
 const doGenerate = async (notebookId: string): Promise<InstanceType<typeof TableOfContents>> => {
     const docs = await getReadyDocuments(notebookId)
 
@@ -58,6 +68,16 @@ const doGenerate = async (notebookId: string): Promise<InstanceType<typeof Table
 }
 
 
+/**
+ * Ambil Table of Contents notebook.
+ *
+ * Params: `notebookId`
+ * - Jika ToC sudah ada di DB, langsung dikembalikan (cache).
+ * - Jika belum ada, generate otomatis dari dokumen siap lalu simpan.
+ * - Gagal 422 jika belum ada dokumen dengan `parseStatus: "done"`.
+ *
+ * Route: GET /notebooks/:notebookId/toc
+ */
 export const getToc = async (req: Request, res: Response) => {
     try {
         const { notebookId } = req.params
@@ -101,6 +121,16 @@ export const getToc = async (req: Request, res: Response) => {
     }
 }
 
+/**
+ * Paksa regenerate Table of Contents (hapus yang lama dulu).
+ *
+ * Params: `notebookId`
+ * - Hapus ToC existing, lalu generate ulang dari dokumen siap.
+ * - Sukses 201 mengembalikan ToC baru.
+ * - Gagal 422 jika belum ada dokumen siap diproses.
+ *
+ * Route: POST /notebooks/:notebookId/toc
+ */
 export const regenerateToc = async (req: Request, res: Response) => {
     try {
         const { notebookId } = req.params

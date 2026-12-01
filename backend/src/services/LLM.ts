@@ -7,6 +7,11 @@ const llmLogger = createModuleLogger("llm")
 const LLM_PROVIDER = "google-gemini"
 const LLM_MODEL_NAME = "gemini-3.5-flash"
 
+// ─── AIPORT CONFIG ────────────────────────────────────────────────────────────
+const AIPORT_BASE_URL = "https://aiport.id/v1"
+const AIPORT_MODEL_NAME = "gemini-3.8-flash"
+const AIPORT_PROVIDER = "aiport"
+
 export interface RetrievedChunk {
     documentId: Types.ObjectId
     documentTitle: string
@@ -173,7 +178,7 @@ const determineSourceType = (
  * @param history    - N pesan terakhir untuk konteks multi-turn (user + assistant bergantian)
  * @returns          - Jawaban Gemini + citations + sourceType siap simpan ke DB
  */
-export const askLLM = async (
+const askLLMViaGemini = async (
     question: string,
     chunks: RetrievedChunk[],
     history: ChatHistoryEntry[],
@@ -242,3 +247,118 @@ export const askLLM = async (
         throw err
     }
 }
+
+// ─── AIport provider ──────────────────────────────────────────────────────────
+
+/**
+ * Jalankan pipeline RAG ke AIport (OpenAI-compatible endpoint).
+ *
+ * Gunakan ini sebagai alternatif jika Gemini sedang limit/down.
+ * Untuk switch: di fungsi askLLM di bawah, comment `askLLMViaGemini`
+ * dan uncomment `askLLMViaAIport`.
+ *
+ * Model default: deepseek-v4-flash (bisa ganti ke model lain di AIPORT_MODEL_NAME)
+ */
+const askLLMViaAIport = async (
+    question: string,
+    chunks: RetrievedChunk[],
+    history: ChatHistoryEntry[],
+): Promise<LLMResult> => {
+    const startedAt = Date.now()
+    const prompt = buildPrompt(question, chunks)
+
+    // Konversi history ke format OpenAI (role: "user"|"assistant")
+    const messages: { role: string; content: string }[] = [
+        ...history.map((entry) => ({
+            role: entry.role, // sudah "user" atau "assistant", tidak perlu konversi
+            content: entry.content,
+        })),
+        { role: "user", content: prompt },
+    ]
+
+    llmLogger.info(
+        {
+            event: "ai.generation.started",
+            provider: AIPORT_PROVIDER,
+            model: AIPORT_MODEL_NAME,
+            operation: "rag_chat",
+            chunksCount: chunks.length,
+            historyCount: history.length,
+        },
+        "LLM generation started",
+    )
+
+    try {
+        const res = await fetch(`${AIPORT_BASE_URL}/chat/completions`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ${envVariable.AIPORT_API_KEY}`,
+            },
+            body: JSON.stringify({
+                model: AIPORT_MODEL_NAME,
+                messages,
+            }),
+        })
+
+        if (!res.ok) {
+            const errBody = await res.text()
+            throw new Error(`AIport error ${res.status}: ${errBody}`)
+        }
+
+        const data = await res.json() as {
+            choices: { message: { content: string } }[]
+            usage?: { prompt_tokens: number; completion_tokens: number; total_tokens: number }
+        }
+
+        const responseText = data.choices[0]?.message?.content ?? ""
+
+        const { citations, content: reNumberedContent } = parseCitations(responseText, chunks)
+        const sourceType = determineSourceType(reNumberedContent, citations)
+
+        llmLogger.info(
+            {
+                event: "ai.generation.completed",
+                provider: AIPORT_PROVIDER,
+                model: AIPORT_MODEL_NAME,
+                operation: "rag_chat",
+                durationMs: Date.now() - startedAt,
+                citationsCount: citations.length,
+                sourceType,
+                ...(data.usage ? { tokenUsage: data.usage } : {}),
+            },
+            "LLM generation completed",
+        )
+
+        return {
+            content: reNumberedContent,
+            citations,
+            sourceType,
+        }
+    } catch (err) {
+        const safeErr = extractSafeError(err)
+        llmLogger.error(
+            {
+                event: "ai.generation.failed",
+                provider: AIPORT_PROVIDER,
+                model: AIPORT_MODEL_NAME,
+                operation: "rag_chat",
+                durationMs: Date.now() - startedAt,
+                errorCategory: safeErr.errorCategory,
+                ...(safeErr.providerStatus !== undefined ? { providerStatus: safeErr.providerStatus } : {}),
+                err,
+            },
+            "LLM generation failed",
+        )
+        throw err
+    }
+}
+
+// ─── SWITCH PROVIDER DI SINI ──────────────────────────────────────────────────
+// Aktifkan salah satu. Comment yang tidak dipakai.
+//
+// Opsi 1 — Google Gemini (default):
+// export const askLLM = askLLMViaGemini
+//
+// Opsi 2 — AIport (alternatif kalau Gemini limit/down):
+export const askLLM = askLLMViaAIport

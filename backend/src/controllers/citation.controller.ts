@@ -5,6 +5,15 @@ import { createModuleLogger } from "../config/logger.js"
 
 const citationLogger = createModuleLogger("citation")
 
+/**
+ * Ambil detail satu citation dari pesan assistant.
+ *
+ * Params: `messageId`, `citationIndex` (angka ≥ 1, sesuai nomor sitasi `[n]` di jawaban LLM)
+ * - Gagal 404 jika message atau citation dengan index tersebut tidak ditemukan.
+ * - Sukses 200 mengembalikan objek `citation` (documentId, title, halaman, snippet, dll.).
+ *
+ * Route: GET /citations/:messageId/:citationIndex
+ */
 export const getCitation = async (req: Request, res: Response) => {
     try {
         const { messageId, citationIndex } = req.params

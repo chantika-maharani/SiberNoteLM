@@ -8,6 +8,7 @@ import Chunk from "../models/chunk.model.js"
 import TableOfContents from "../models/toc.model.js"
 import { chunkPDF, chunkPPTX, chunkTXT, chunkDOCX, NoTextError, ParseError, cleanPdfText } from "../services/chunking.js"
 
+/** Minimal total karakter konten chunk agar dokumen diterima (di bawah ini ditolak). */
 const MIN_CONTENT_CHARS = 50
 import response from "../utils/response.js"
 import envVariable from "../utils/ENV.js"
@@ -16,8 +17,10 @@ import { createModuleLogger } from "../config/logger.js"
 
 const docLogger = createModuleLogger("document")
 
+/** Tipe file dokumen yang didukung. */
 type FileType = "pdf" | "pptx" | "txt" | "docx"
 
+/** Mapping MIME type → tipe file internal. */
 const MIME_TO_FILETYPE: Record<string, FileType> = {
     "application/pdf": "pdf",
     "application/vnd.openxmlformats-officedocument.presentationml.presentation": "pptx",
@@ -25,6 +28,7 @@ const MIME_TO_FILETYPE: Record<string, FileType> = {
     "text/plain": "txt",
 }
 
+/** Mapping MIME type → ekstensi file di disk. */
 const MIME_TO_EXT: Record<string, string> = {
     "application/pdf": "pdf",
     "application/vnd.openxmlformats-officedocument.presentationml.presentation": "pptx",
@@ -32,6 +36,12 @@ const MIME_TO_EXT: Record<string, string> = {
     "text/plain": "txt",
 }
 
+/**
+ * Simpan buffer file ke disk dan kembalikan URL publik.
+ *
+ * Path: `UPLOADS_DIR/documents/{userId}/{notebookId}/{baseName}.{ext}`
+ * URL: `{UPLOAD_BASE_URL}/documents/{userId}/{notebookId}/{baseName}.{ext}`
+ */
 const saveFileToDisk = (
     buffer: Buffer,
     baseName: string,
@@ -54,6 +64,10 @@ const saveFileToDisk = (
     return `${base}/documents/${userId}/${notebookId}/${filename}`
 }
 
+/**
+ * Buat nama file unik di dalam notebook.
+ * Jika judul (tanpa ekstensi) sudah ada, tambahkan suffix ` (1)`, ` (2)`, dst.
+ */
 export const generateUniqueFileName = async (
     notebookId: string,
     originalName: string
@@ -77,8 +91,24 @@ export const generateUniqueFileName = async (
     return newName
 }
 
-// ── upload document ──────────────────────────────────────────────────────────
-
+/**
+ * Upload dokumen ke notebook lalu proses chunking di background.
+ *
+ * Membutuhkan `authenticate` + `handleDocumentUpload` (multer).
+ * Params: `notebookId`
+ * Body (multipart): field file `file` — format PDF, PPTX, DOCX, atau TXT.
+ *
+ * Alur kerja:
+ * 1. Validasi kepemilikan notebook dan format file.
+ * 2. Simpan file ke disk, buat record Document dengan `parseStatus: "pending"`.
+ * 3. Langsung return 201 ke client (tidak block).
+ * 4. Background (`setImmediate`): chunk + embed sesuai tipe file.
+ *    - Konten terlalu sedikit (< `MIN_CONTENT_CHARS`) → dokumen dihapus.
+ *    - Gagal parse/chunk → file + record dihapus (atau ditandai `error` jika cleanup gagal).
+ *    - Sukses → `parseStatus: "done"`, ToC lama dihapus agar regenerate.
+ *
+ * Route: POST /documents/:notebookId
+ */
 export const uploadDocument = async (req: Request, res: Response) => {
     try {
         const userId = req.userId
@@ -297,6 +327,14 @@ export const uploadDocument = async (req: Request, res: Response) => {
 }
 
 
+/**
+ * Ambil daftar dokumen di notebook (status `done` atau `pending`).
+ *
+ * Params: `notebookId` — notebook harus milik user yang login.
+ * Diurutkan `createdAt` terbaru.
+ *
+ * Route: GET /documents/:notebookId
+ */
 export const getDocumentsByNotebook = async (req: Request, res: Response) => {
     try {
         const userId = req.userId
@@ -331,7 +369,15 @@ export const getDocumentsByNotebook = async (req: Request, res: Response) => {
     }
 }
 
-// delete document — kepemilikan dicek di isDocumentOwner
+/**
+ * Hapus dokumen beserta file fisik dan chunks-nya.
+ *
+ * Params: `documentId`
+ * Kepemilikan dicek di middleware `isDocumentOwner`.
+ * Juga mencoba hapus folder parent jika sudah kosong.
+ *
+ * Route: DELETE /documents/:documentId
+ */
 export const deleteDocument = async (req: Request, res: Response) => {
     try {
         const { documentId } = req.params
@@ -384,7 +430,16 @@ export const deleteDocument = async (req: Request, res: Response) => {
 }
 
 
-// update nama document — kepemilikan dicek di isDocumentOwner
+/**
+ * Update judul/nama dokumen.
+ *
+ * Params: `documentId`
+ * Body: `{ name }` — disimpan ke field `title`.
+ * Juga sync `citations.documentTitle` di messages yang mereferensikan dokumen ini.
+ * Kepemilikan dicek di middleware `isDocumentOwner`.
+ *
+ * Route: PATCH /documents/:documentId
+ */
 export const updateDocument = async (req: Request, res: Response) => {
     try {
         const { name } = req.body
@@ -442,6 +497,16 @@ export const updateDocument = async (req: Request, res: Response) => {
 }
 
 
+/**
+ * Ambil isi teks satu halaman (atau chunk) dokumen.
+ *
+ * Params: `documentId`, `page` (angka ≥ 1)
+ * - PDF/PPTX: ambil chunks yang mencakup nomor halaman tersebut.
+ * - DOCX/TXT: `page` diperlakukan sebagai `chunkIndex + 1`.
+ * - Konten digabung lalu dibersihkan via `cleanPdfText`.
+ *
+ * Route: GET /documents/:documentId/pages/:page
+ */
 export const getDocumentPage = async (req: Request, res: Response) => {
     try {
         const { documentId, page: pageParam } = req.params
@@ -506,6 +571,15 @@ export const getDocumentPage = async (req: Request, res: Response) => {
     }
 }
 
+/**
+ * Cek status parsing dokumen (untuk polling setelah upload).
+ *
+ * Params: `documentId`
+ * - Hanya pemilik notebook yang boleh akses.
+ * - Sukses mengembalikan `{ parseStatus, parseError, totalPages }`.
+ *
+ * Route: GET /documents/status/:documentId
+ */
 export const getDocumentStatus = async (req: Request, res: Response) => {
     try {
         const userId = req.userId

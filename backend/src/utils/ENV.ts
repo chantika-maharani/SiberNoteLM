@@ -24,6 +24,7 @@ const envVariable: {
     CLOUDINARY_CLOUD_NAME: string
     GEMINI_MODEL:string
     GEMINI_MODEL_Flashcard: string
+    AIPORT_API_KEY: string
 } = {
     PORT: Number(process.env.PORT) || 8080,
     NODE_ENV: process.env.NODE_ENV || "development",
@@ -45,7 +46,8 @@ const envVariable: {
     CLOUDINARY_API_KEY: process.env.CLOUDINARY_API_KEY||"",
     CLOUDINARY_API_SECRET: process.env.CLOUDINARY_API_SECRET||"",
     GEMINI_MODEL: process.env.GEMINI_MODEL||"",
-    GEMINI_MODEL_Flashcard: process.env.GEMINI_MODEL_Flashcard||""
+    GEMINI_MODEL_Flashcard: process.env.GEMINI_MODEL_Flashcard||"",
+    AIPORT_API_KEY: process.env.AIPORT_API_KEY||"",
 }
 
 export default envVariable
