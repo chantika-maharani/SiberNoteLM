@@ -23,7 +23,7 @@
 
     {
       "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-      "description": "Jumlah login berhasil per hari",
+      "description": "Jumlah login berhasil per interval",
       "fieldConfig": {
         "defaults": {
           "color": { "mode": "palette-classic" },
@@ -40,18 +40,18 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (container) (count_over_time({container=\"sibernote-backend\"} | json | event=`auth.login.success` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.login.success\"} [$__interval]))",
           "legendFormat": "Login sukses",
           "refId": "A"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (container) (count_over_time({container=\"sibernote-backend\"} | json | event=`auth.login.failed` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.login.failed\"} [$__interval]))",
           "legendFormat": "Login gagal",
           "refId": "B"
         }
       ],
-      "title": "Login per interval",
+      "title": "Login per Interval",
       "type": "timeseries"
     },
 
@@ -64,9 +64,7 @@
           "unit": "short",
           "thresholds": {
             "mode": "absolute",
-            "steps": [
-              { "color": "green", "value": null }
-            ]
+            "steps": [{ "color": "green", "value": null }]
           }
         }
       },
@@ -76,7 +74,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`auth.login.success` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.login.success\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -94,9 +92,7 @@
           "unit": "short",
           "thresholds": {
             "mode": "absolute",
-            "steps": [
-              { "color": "blue", "value": null }
-            ]
+            "steps": [{ "color": "blue", "value": null }]
           }
         }
       },
@@ -106,7 +102,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`auth.register.success` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.register.success\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -130,7 +126,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`auth.logout` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.logout\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -154,7 +150,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`auth.login.failed` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.login.failed\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -165,7 +161,7 @@
 
     {
       "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-      "description": "Alasan login gagal (kredensial salah, internal error, dll)",
+      "description": "Alasan login gagal — parse dari field reason di log",
       "fieldConfig": {
         "defaults": { "unit": "short" },
         "overrides": []
@@ -181,7 +177,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (reason) (count_over_time({container=\"sibernote-backend\"} | json | event=`auth.login.failed` [$__range]))",
+          "expr": "sum by (reason) (count_over_time({container=\"sibernote-backend\", event=\"auth.login.failed\"} | json reason [$__range]))",
           "legendFormat": "{{reason}}",
           "refId": "A"
         }
@@ -193,6 +189,167 @@
     {
       "collapsed": false,
       "gridPos": { "h": 1, "w": 24, "x": 0, "y": 9 },
+      "id": 110,
+      "title": "🔄 Token Refresh & Sesi Aktif",
+      "type": "row"
+    },
+
+    {
+      "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+      "description": "Jumlah token refresh per interval — mencerminkan sesi yang masih aktif",
+      "fieldConfig": {
+        "defaults": {
+          "color": { "mode": "palette-classic" },
+          "custom": { "fillOpacity": 15, "lineWidth": 2 },
+          "unit": "short"
+        }
+      },
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 10 },
+      "id": 111,
+      "options": {
+        "legend": { "displayMode": "list", "placement": "bottom" },
+        "tooltip": { "mode": "multi" }
+      },
+      "targets": [
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.success\"} [$__interval]))",
+          "legendFormat": "Refresh sukses",
+          "refId": "A"
+        },
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.failed\"} [$__interval]))",
+          "legendFormat": "Refresh gagal",
+          "refId": "B"
+        }
+      ],
+      "title": "Token Refresh per Interval",
+      "type": "timeseries"
+    },
+
+    {
+      "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+      "description": "Total token refresh berhasil — proxy untuk jumlah sesi aktif dalam rentang waktu",
+      "fieldConfig": {
+        "defaults": {
+          "color": { "fixedColor": "purple", "mode": "fixed" },
+          "unit": "short",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [{ "color": "purple", "value": null }]
+          }
+        }
+      },
+      "gridPos": { "h": 3, "w": 4, "x": 12, "y": 10 },
+      "id": 112,
+      "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
+      "targets": [
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.success\"} [$__range]))",
+          "legendFormat": "",
+          "refId": "A"
+        }
+      ],
+      "title": "Total Token Refresh",
+      "type": "stat"
+    },
+
+    {
+      "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+      "description": "Token refresh gagal — bisa berarti token expired atau sudah di-revoke (logout)",
+      "fieldConfig": {
+        "defaults": {
+          "color": { "fixedColor": "orange", "mode": "fixed" },
+          "unit": "short",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "orange", "value": 1 },
+              { "color": "red", "value": 20 }
+            ]
+          }
+        }
+      },
+      "gridPos": { "h": 3, "w": 4, "x": 16, "y": 10 },
+      "id": 113,
+      "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
+      "targets": [
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.failed\"} [$__range]))",
+          "legendFormat": "",
+          "refId": "A"
+        }
+      ],
+      "title": "Total Refresh Gagal",
+      "type": "stat"
+    },
+
+    {
+      "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+      "description": "Alasan token refresh gagal",
+      "fieldConfig": {
+        "defaults": { "unit": "short" },
+        "overrides": []
+      },
+      "gridPos": { "h": 4, "w": 4, "x": 20, "y": 10 },
+      "id": 114,
+      "options": {
+        "reduceOptions": { "calcs": ["sum"] },
+        "orientation": "vertical",
+        "displayMode": "gradient",
+        "showUnfilled": true
+      },
+      "targets": [
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum by (reason) (count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.failed\"} | json reason [$__range]))",
+          "legendFormat": "{{reason}}",
+          "refId": "A"
+        }
+      ],
+      "title": "Alasan Refresh Gagal",
+      "type": "bargauge"
+    },
+
+    {
+      "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+      "description": "Perbandingan login baru vs token refresh — login = sesi baru, refresh = sesi lanjut",
+      "fieldConfig": {
+        "defaults": { "unit": "short" },
+        "overrides": []
+      },
+      "gridPos": { "h": 4, "w": 8, "x": 12, "y": 13 },
+      "id": 115,
+      "options": {
+        "legend": { "displayMode": "table", "placement": "right" },
+        "pieType": "donut",
+        "tooltip": { "mode": "single" }
+      },
+      "targets": [
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.login.success\"} [$__range]))",
+          "legendFormat": "Login baru",
+          "refId": "A"
+        },
+        {
+          "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"auth.refresh.success\"} [$__range]))",
+          "legendFormat": "Refresh sesi",
+          "refId": "B"
+        }
+      ],
+      "title": "Login Baru vs Refresh Sesi",
+      "type": "piechart"
+    },
+
+    {
+      "collapsed": false,
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 17 },
       "id": 101,
       "title": "🌐 HTTP Requests",
       "type": "row"
@@ -207,12 +364,12 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 10 },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 18 },
       "id": 10,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (status) (count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` [$__interval]))",
+          "expr": "sum by (status) (count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} | json status=\"res.statusCode\" [$__interval]))",
           "legendFormat": "HTTP {{status}}",
           "refId": "A"
         }
@@ -232,7 +389,7 @@
           { "matcher": { "id": "byName", "options": "5xx" }, "properties": [{ "id": "color", "value": { "fixedColor": "red", "mode": "fixed" } }] }
         ]
       },
-      "gridPos": { "h": 8, "w": 6, "x": 12, "y": 10 },
+      "gridPos": { "h": 8, "w": 6, "x": 12, "y": 18 },
       "id": 11,
       "options": {
         "reduceOptions": { "calcs": ["sum"] },
@@ -243,19 +400,19 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` | res_statusCode >= 200 | res_statusCode < 300 [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} | json status=\"res.statusCode\" | status >= 200 | status < 300 [$__range]))",
           "legendFormat": "2xx",
           "refId": "A"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` | res_statusCode >= 400 | res_statusCode < 500 [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} | json status=\"res.statusCode\" | status >= 400 | status < 500 [$__range]))",
           "legendFormat": "4xx",
           "refId": "B"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` | res_statusCode >= 500 [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} | json status=\"res.statusCode\" | status >= 500 [$__range]))",
           "legendFormat": "5xx",
           "refId": "C"
         }
@@ -281,13 +438,13 @@
           }
         }
       },
-      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 10 },
+      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 18 },
       "id": 12,
       "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` | res_statusCode >= 500 [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} | json status=\"res.statusCode\" | status >= 500 [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -305,13 +462,13 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 14 },
+      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 22 },
       "id": 13,
       "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`http.request.completed` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"http.request.completed\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -322,7 +479,7 @@
 
     {
       "collapsed": false,
-      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 18 },
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 26 },
       "id": 102,
       "title": "🤖 AI Generation",
       "type": "row"
@@ -330,19 +487,19 @@
 
     {
       "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-      "description": "Jumlah AI generation (RAG chat + summary + flashcard + TOC) per interval",
+      "description": "Jumlah AI generation per interval dikelompokkan per operasi",
       "fieldConfig": {
         "defaults": {
           "custom": { "fillOpacity": 10, "lineWidth": 2 },
           "unit": "short"
         }
       },
-      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 19 },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 27 },
       "id": 20,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (operation) (count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.completed` [$__interval]))",
+          "expr": "sum by (operation) (count_over_time({container=\"sibernote-backend\", event=\"ai.generation.completed\"} | json operation [$__interval]))",
           "legendFormat": "{{operation}}",
           "refId": "A"
         }
@@ -361,12 +518,12 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 19 },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 27 },
       "id": 21,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (provider) (count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.failed` [$__interval]))",
+          "expr": "sum by (provider) (count_over_time({container=\"sibernote-backend\", event=\"ai.generation.failed\"} | json provider [$__interval]))",
           "legendFormat": "Gagal — {{provider}}",
           "refId": "A"
         }
@@ -391,7 +548,7 @@
           }
         }
       },
-      "gridPos": { "h": 6, "w": 8, "x": 0, "y": 27 },
+      "gridPos": { "h": 6, "w": 8, "x": 0, "y": 35 },
       "id": 22,
       "options": {
         "reduceOptions": { "calcs": ["mean"] },
@@ -402,7 +559,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "avg by (operation) (avg_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.completed` | unwrap durationMs [$__range]))",
+          "expr": "avg by (operation) (avg_over_time({container=\"sibernote-backend\", event=\"ai.generation.completed\"} | json operation, durationMs [$__range]))",
           "legendFormat": "{{operation}}",
           "refId": "A"
         }
@@ -420,13 +577,13 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 3, "w": 8, "x": 8, "y": 27 },
+      "gridPos": { "h": 3, "w": 8, "x": 8, "y": 35 },
       "id": 23,
       "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.completed` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"ai.generation.completed\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -452,13 +609,13 @@
           }
         }
       },
-      "gridPos": { "h": 3, "w": 8, "x": 8, "y": 30 },
+      "gridPos": { "h": 3, "w": 8, "x": 8, "y": 38 },
       "id": 24,
       "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.failed` [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"ai.generation.failed\"} [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -474,7 +631,7 @@
         "defaults": { "unit": "short" },
         "overrides": []
       },
-      "gridPos": { "h": 6, "w": 8, "x": 16, "y": 27 },
+      "gridPos": { "h": 6, "w": 8, "x": 16, "y": 35 },
       "id": 25,
       "options": {
         "legend": { "displayMode": "table", "placement": "right" },
@@ -484,7 +641,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (provider) (count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.completed` [$__range]))",
+          "expr": "sum by (provider) (count_over_time({container=\"sibernote-backend\", event=\"ai.generation.completed\"} | json provider [$__range]))",
           "legendFormat": "{{provider}}",
           "refId": "A"
         }
@@ -495,7 +652,7 @@
 
     {
       "collapsed": false,
-      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 33 },
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 41 },
       "id": 103,
       "title": "📄 Dokumen & RAG",
       "type": "row"
@@ -503,25 +660,25 @@
 
     {
       "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-      "description": "Jumlah dokumen yang selesai di-chunk dan di-embed per interval",
+      "description": "Jumlah dokumen yang selesai di-embed per interval",
       "fieldConfig": {
         "defaults": {
           "custom": { "fillOpacity": 10, "lineWidth": 2 },
           "unit": "short"
         }
       },
-      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 34 },
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 42 },
       "id": 30,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`ai.embedding.completed` | taskType=`RETRIEVAL_DOCUMENT` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"ai.embedding.completed\"} | json taskType | taskType=`RETRIEVAL_DOCUMENT` [$__interval]))",
           "legendFormat": "Dokumen di-embed",
           "refId": "A"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`ai.embedding.failed` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"ai.embedding.failed\"} [$__interval]))",
           "legendFormat": "Embedding gagal",
           "refId": "B"
         }
@@ -539,18 +696,18 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 7, "w": 12, "x": 12, "y": 34 },
+      "gridPos": { "h": 7, "w": 12, "x": 12, "y": 42 },
       "id": 31,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`rag.retrieval.completed` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"rag.retrieval.completed\"} [$__interval]))",
           "legendFormat": "RAG retrieval selesai",
           "refId": "A"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json | event=`rag.retrieval.failed` [$__interval]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\", event=\"rag.retrieval.failed\"} [$__interval]))",
           "legendFormat": "RAG retrieval gagal",
           "refId": "B"
         }
@@ -576,13 +733,13 @@
           }
         }
       },
-      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 41 },
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 49 },
       "id": 32,
       "options": { "reduceOptions": { "calcs": ["mean"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "avg(avg_over_time({container=\"sibernote-backend\"} | json | event=`rag.retrieval.completed` | unwrap durationMs [$__range]))",
+          "expr": "avg(avg_over_time({container=\"sibernote-backend\", event=\"rag.retrieval.completed\"} | json durationMs | unwrap durationMs [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -600,13 +757,13 @@
           "unit": "short"
         }
       },
-      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 41 },
+      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 49 },
       "id": 33,
       "options": { "reduceOptions": { "calcs": ["mean"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "avg(avg_over_time({container=\"sibernote-backend\"} | json | event=`rag.retrieval.completed` | unwrap retrievedChunksCount [$__range]))",
+          "expr": "avg(avg_over_time({container=\"sibernote-backend\", event=\"rag.retrieval.completed\"} | json retrievedChunksCount | unwrap retrievedChunksCount [$__range]))",
           "legendFormat": "",
           "refId": "A"
         }
@@ -621,7 +778,7 @@
       "fieldConfig": {
         "defaults": { "unit": "short" }
       },
-      "gridPos": { "h": 4, "w": 12, "x": 12, "y": 41 },
+      "gridPos": { "h": 4, "w": 12, "x": 12, "y": 49 },
       "id": 34,
       "options": {
         "legend": { "displayMode": "table", "placement": "right" },
@@ -631,7 +788,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (sourceType) (count_over_time({container=\"sibernote-backend\"} | json | event=`ai.generation.completed` | operation=`rag_chat` [$__range]))",
+          "expr": "sum by (sourceType) (count_over_time({container=\"sibernote-backend\", event=\"ai.generation.completed\"} | json operation, sourceType | operation=`rag_chat` [$__range]))",
           "legendFormat": "{{sourceType}}",
           "refId": "A"
         }
@@ -642,7 +799,7 @@
 
     {
       "collapsed": false,
-      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 45 },
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 53 },
       "id": 104,
       "title": "🚨 Error & Log Level",
       "type": "row"
@@ -663,12 +820,12 @@
           { "matcher": { "id": "byName", "options": "fatal" }, "properties": [{ "id": "color", "value": { "fixedColor": "dark-red", "mode": "fixed" } }] }
         ]
       },
-      "gridPos": { "h": 8, "w": 16, "x": 0, "y": 46 },
+      "gridPos": { "h": 8, "w": 16, "x": 0, "y": 54 },
       "id": 40,
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (level) (count_over_time({container=\"sibernote-backend\"} | json [$__interval]))",
+          "expr": "sum by (level) (count_over_time({container=\"sibernote-backend\", level=~\"info|warn|error|fatal\"} [$__interval]))",
           "legendFormat": "{{level}}",
           "refId": "A"
         }
@@ -693,7 +850,7 @@
           }
         }
       },
-      "gridPos": { "h": 4, "w": 8, "x": 16, "y": 46 },
+      "gridPos": { "h": 4, "w": 8, "x": 16, "y": 54 },
       "id": 41,
       "options": { "reduceOptions": { "calcs": ["sum"] }, "orientation": "auto", "textMode": "auto", "colorMode": "background" },
       "targets": [
@@ -717,7 +874,7 @@
     {
       "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
       "description": "Log error dan fatal terbaru dari backend — klik baris untuk detail lengkap",
-      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 54 },
+      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 62 },
       "id": 42,
       "options": {
         "dedupStrategy": "none",
@@ -732,7 +889,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "{container=\"sibernote-backend\", level=~\"error|fatal\"} | json",
+          "expr": "{container=\"sibernote-backend\", level=~\"error|fatal\"}",
           "legendFormat": "",
           "refId": "A"
         }
@@ -753,4 +910,3 @@
   "uid": "sibernote-backend-v1",
   "version": 1
 }
-
