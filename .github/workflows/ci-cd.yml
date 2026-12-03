@@ -81,6 +81,24 @@ jobs:
         run: npm run build
 
       # ── Docker Compose Validation ───────────────────────────────────────────
+      - name: Prepare files required by docker-compose validation
+        run: |
+          # dozzle/users.yml — placeholder hash (60 karakter, format bcrypt valid)
+          mkdir -p dozzle
+          echo 'users:' > dozzle/users.yml
+          echo '  admin:' >> dozzle/users.yml
+          echo '    password: "$2a$11$rBnfMKrXJlPPBDGUHi6qTOL1oRWuKGQY8HzA0TqY6EbYKGQY8HzA0"' >> dozzle/users.yml
+          echo '    email: ""' >> dozzle/users.yml
+          echo '    name: "admin"' >> dozzle/users.yml
+          # loki & promtail config sudah ada di repo
+          # grafana provisioning sudah ada di repo
+          # Set env vars wajib untuk docker-compose.prod.yml
+          echo "UPLOADS_DIR=/tmp/sibernote-uploads" >> $GITHUB_ENV
+          echo "GHCR_REGISTRY=ghcr.io/placeholder" >> $GITHUB_ENV
+          echo "IMAGE_TAG=latest" >> $GITHUB_ENV
+          echo "GRAFANA_ADMIN_USER=admin" >> $GITHUB_ENV
+          echo "GRAFANA_ADMIN_PASSWORD=admin" >> $GITHUB_ENV
+
       - name: Validate docker-compose.yml
         run: docker compose -f docker-compose.yml config --quiet
 
