@@ -26,8 +26,15 @@ export interface ParsedChapter {
 
 // ─── setup ────────────────────────────────────────────────────────────────────
 
+// ── Opsi 1: Google Gemini (default) ──────────────────────────────────────────
 const genAI = new GoogleGenerativeAI(envVariable.GEMINI_MODEL)
 const model = genAI.getGenerativeModel({ model: TOC_MODEL_NAME })
+
+// ── Opsi 2: AIport (alternatif kalau Gemini limit/down) ──────────────────────
+const AIPORT_TOC_BASE_URL = "https://aiport.id/v1"
+const AIPORT_TOC_MODEL_NAME = "deepseek-v4-flash"
+const AIPORT_TOC_PROVIDER = "aiport"
+const TOC_PROVIDER = "google-gemini"
 
 /** Maksimal chunk yang dikirim ke Gemini — batasi token */
 const MAX_CHUNKS = 300
@@ -351,6 +358,87 @@ const generateContentWithRetry = async (
     }
 }
 
+/**
+ * Generate ToC via AIport (OpenAI-compatible endpoint).
+ *
+ * Gunakan ini jika Gemini sedang limit/down.
+ * Untuk switch: di bagian bawah file, comment `generateTocContent = generateContentWithRetry`
+ * dan uncomment `generateTocContent = generateTocContentViaAIport`.
+ */
+const generateTocContentViaAIport = async (prompt: string): Promise<string> => {
+    const startedAt = Date.now()
+    tocServiceLogger.info(
+        {
+            event: "ai.generation.started",
+            provider: AIPORT_TOC_PROVIDER,
+            model: AIPORT_TOC_MODEL_NAME,
+            operation: "toc",
+        },
+        "LLM ToC generation started",
+    )
+
+    const res = await fetch(`${AIPORT_TOC_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${envVariable.AIPORT_API_KEY}`,
+        },
+        body: JSON.stringify({
+            model: AIPORT_TOC_MODEL_NAME,
+            messages: [{ role: "user", content: prompt }],
+            response_format: { type: "json_object" },
+        }),
+    })
+
+    if (!res.ok) {
+        const errBody = await res.text()
+        const aiportErr = new Error(`AIport toc error ${res.status}: ${errBody}`)
+        const safeErr = extractSafeError(aiportErr)
+        tocServiceLogger.error(
+            {
+                event: "ai.generation.failed",
+                provider: AIPORT_TOC_PROVIDER,
+                model: AIPORT_TOC_MODEL_NAME,
+                operation: "toc",
+                durationMs: Date.now() - startedAt,
+                errorCategory: safeErr.errorCategory,
+                ...(safeErr.providerStatus !== undefined ? { providerStatus: safeErr.providerStatus } : {}),
+                err: aiportErr,
+            },
+            "LLM ToC generation failed",
+        )
+        throw aiportErr
+    }
+
+    const data = await res.json() as {
+        choices: { message: { content: string } }[]
+        usage?: object
+    }
+
+    const text = data.choices[0]?.message?.content ?? ""
+    tocServiceLogger.info(
+        {
+            event: "ai.generation.completed",
+            provider: AIPORT_TOC_PROVIDER,
+            model: AIPORT_TOC_MODEL_NAME,
+            operation: "toc",
+            durationMs: Date.now() - startedAt,
+            ...(data.usage ? { tokenUsage: data.usage } : {}),
+        },
+        "LLM ToC generation completed",
+    )
+    return text
+}
+
+// ─── SWITCH PROVIDER TOC DI SINI ─────────────────────────────────────────────
+// Aktifkan salah satu. Comment yang tidak dipakai.
+//
+// Opsi 1 — Google Gemini (default):
+// const generateTocContent = generateContentWithRetry
+//
+// Opsi 2 — AIport (alternatif kalau Gemini limit/down):
+const generateTocContent = generateTocContentViaAIport
+
 // ─── main export ──────────────────────────────────────────────────────────────
 
 /**
@@ -361,6 +449,6 @@ export const generateToc = async (docs: TocDocument[]): Promise<ParsedChapter[]>
     const chunksByDoc = await fetchChunksForDocs(docs)
     const prompt = buildTocPrompt(docs, chunksByDoc as Map<string, { pageStart: number; pageEnd: number; content: string; chunkIndex?: number }[]>)
 
-    const raw = await generateContentWithRetry(prompt)
+    const raw = await generateTocContent(prompt)
     return parseAndValidate(raw, docs)
 }
