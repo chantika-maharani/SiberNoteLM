@@ -10,7 +10,8 @@
     "start": "node ./dist/index.js",
     "db:setup": "tsx ./scripts/setup.ts",
     "db:seed": "tsx ./scripts/seed.ts",
-    "db:seed:fresh": "tsx ./scripts/seed.ts -- --fresh"
+    "db:seed:fresh": "tsx ./scripts/seed.ts -- --fresh",
+    "db:migrate": "tsx ./migrasi/setup.ts"
   },
   "keywords": [],
   "author": "",
