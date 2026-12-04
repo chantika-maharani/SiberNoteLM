@@ -58,7 +58,12 @@ export function ProfilePage({
     setUploading(true);
     try {
       const data = await updateProfile({ avatar: file }, accessToken);
-      onProfileUpdated(normalizeProfile(data?.user ?? profile));
+      const updatedProfile = normalizeProfile(data?.user ?? profile);
+      if (updatedProfile.avatarUrl) {
+        const separator = updatedProfile.avatarUrl.includes("?") ? "&" : "?";
+        updatedProfile.avatarUrl = `${updatedProfile.avatarUrl}${separator}v=${Date.now()}`;
+      }
+      onProfileUpdated(updatedProfile);
       notify(MSG_AVATAR_SAVED, "success");
     } catch (err) {
       setAvatarError(errorToMessage(err));

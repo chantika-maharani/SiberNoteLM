@@ -581,7 +581,7 @@ input[type="password"]::-ms-clear {
 }
 
 .dropdown-menu button.danger {
-  color: #550000;
+  color: #B81B1B;
 }
 
 .dropdown-menu--fixed {
@@ -1988,9 +1988,10 @@ chat-menu-btn:hover {
 
 /* Email: tidak bisa diubah */
 .input--readonly {
-  background: transparent;
-  opacity: 0.6;
+  background: #CECECE80;
   cursor: not-allowed;
+  border: 3px solid #635252;
+  color: #CECECE;
 }
 
 /* ======================================================================
@@ -3157,7 +3158,6 @@ chat-menu-btn:hover {
   display: inline-block;
   /* Menambahkan border putih/abu terang di sekeliling avatar seperti pada desain */
   border-radius: 50%;
-  border: 2px solid #e0e0e0; 
 }
 
 /* Badge ikon pensil di pojok kanan bawah */
