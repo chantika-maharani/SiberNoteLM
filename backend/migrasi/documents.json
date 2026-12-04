@@ -1,0 +1,5081 @@
+[{
+	"_id": {
+		"$oid": "6abe0108e68c2e09f153513c"
+	},
+	"notebookId": {
+		"$oid": "6abdff8fe68c2e09f153513b"
+	},
+	"title": "Coba_Ubah_Nama_Ilegal.pdf",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1790836999/sibernote/6abdff74e68c2e09f1535139/6abdff8fe68c2e09f153513b/Transposition_dan_Product_Cipher",
+	"fileSize": 4257812,
+	"totalPages": 0,
+	"parseStatus": "pending",
+	"createdAt": {
+		"$date": "2026-10-01T06:43:20.555Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T07:03:19.736Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6abf556afe72e6930afccacc"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Transposition_dan_Product_Cipher",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1790924138/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Transposition_dan_Product_Cipher",
+	"fileSize": 4257812,
+	"totalPages": 26,
+	"parseStatus": "done",
+	"createdAt": {
+		"$date": "2026-10-02T06:55:38.141Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-02T06:55:46.753Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac30bc9e87df845f7441e63"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Coba_Ubah_Nama_Ilegal.pdf",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791167433/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/%5BIOT%5D_Pertemuan_3_-_Sensor_IoT_20260223_120237_0000",
+	"fileSize": 4414513,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [403 ] Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.)",
+	"createdAt": {
+		"$date": "2026-10-05T02:30:33.888Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T07:28:33.713Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac30d307c051f9474a6a1fa"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "ini update judul document",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791167433/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/%5BIOT%5D_Pertemuan_3_-_Sensor_IoT_20260223_120237_0000",
+	"fileSize": 4414513,
+	"totalPages": 16,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T02:36:32.663Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T03:06:10.957Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac30f743288659386bb721b"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Algo_II_Pertemuan_13_compressed",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791168371/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Algo_II_Pertemuan_13_compressed",
+	"fileSize": 3962577,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-10-05T02:46:12.49Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T02:46:15.905Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac3188d8d23f7917d12c3ed"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "chiper",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791168371/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Algo_II_Pertemuan_13_compressed",
+	"fileSize": 3962577,
+	"totalPages": 19,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T03:25:01.025Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T07:20:43.105Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac352159cbb0f82ee14a45c"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Coba_Ubah_Nama_Ilegal.pdf",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791185428/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Modul_Prototyping_IMK_",
+	"fileSize": 336061,
+	"totalPages": 21,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T07:30:29.747Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T07:30:45.38Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac3521a9cbb0f82ee14a45d"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "popooo.pdf",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791185428/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Modul_Prototyping_IMK_",
+	"fileSize": 336061,
+	"totalPages": 21,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T07:30:34.377Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T07:33:26.184Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac3cbb673c3859f46d0a471"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Algo_II_Pertemuan_13_compressed",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791168371/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Algo_II_Pertemuan_13_compressed",
+	"fileSize": 3962577,
+	"totalPages": 19,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T16:09:26.877Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T16:14:25.536Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac3d2aa7b48b1651456df6d"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "Algo_II_Pertemuan_13_compressed",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791218346/sibernote/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/Algo_II_Pertemuan_13_compressed",
+	"fileSize": 3962577,
+	"totalPages": 19,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T16:39:06.638Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T16:43:22.095Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac3d4f440593aa440e75339"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "EDA_Diamonds(2)",
+	"fileType": "pptx",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791218931/sibernote/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/EDA_Diamonds%282%29",
+	"fileSize": 486860,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-05T16:48:52.585Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-05T16:49:10.701Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6acf2dd0923b502cecb171a8"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "coba",
+	"fileType": "txt",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1791962576/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/coba",
+	"fileSize": 122,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-14T07:22:56.805Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-14T07:22:58.395Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad06f904bc37adce1bd5449"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Tugas_TuRi2",
+	"fileType": "docx",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792044944/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Tugas_TuRi2",
+	"fileSize": 38553,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-15T06:15:44.919Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-15T06:15:54.331Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad070444bc37adce1bd544c"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Tugas_TuRi2",
+	"fileType": "docx",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792044944/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Tugas_TuRi2",
+	"fileSize": 38553,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-15T06:18:44.185Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-15T06:18:55.166Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad423d532b590289e6637c1"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Tugas_TuRi2",
+	"fileType": "docx",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792044944/sibernote/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Tugas_TuRi2",
+	"fileSize": 38553,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-18T01:41:41.564Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T01:41:47.203Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5911da2ed8bae30299370"
+	},
+	"notebookId": {
+		"$oid": "6ad1dcc8a8a5ae8f621bf49d"
+	},
+	"title": "2._Memahami-Data-dan-Sumber-Data",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792377505/sibernote/6ac35df7cf324932592457e4/6ad1dcc8a8a5ae8f621bf49d/2._Memahami-Data-dan-Sumber-Data",
+	"fileSize": 850937,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [403 Forbidden] Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.)",
+	"createdAt": {
+		"$date": "2026-10-19T03:40:13.685Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T03:40:15.32Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5913ca2ed8bae30299371"
+	},
+	"notebookId": {
+		"$oid": "6ad1dcc8a8a5ae8f621bf49d"
+	},
+	"title": "2._Memahami-Data-dan-Sumber-Data",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792377505/sibernote/6ac35df7cf324932592457e4/6ad1dcc8a8a5ae8f621bf49d/2._Memahami-Data-dan-Sumber-Data",
+	"fileSize": 850937,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [403 Forbidden] Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.)",
+	"createdAt": {
+		"$date": "2026-10-19T03:40:44.3Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T03:40:44.651Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad59934a2ed8bae30299378"
+	},
+	"notebookId": {
+		"$oid": "6ad59711a2ed8bae30299375"
+	},
+	"title": "1._Analisis-dan-Visualisasi-Data",
+	"fileType": "pdf",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792383284/sibernote/6ac35df7cf324932592457e4/6ad59711a2ed8bae30299375/1._Analisis-dan-Visualisasi-Data",
+	"fileSize": 878748,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [403 Forbidden] Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.)",
+	"createdAt": {
+		"$date": "2026-10-19T04:14:44.933Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T04:14:46.568Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5a35fb1c3e49da236f409"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "coba",
+	"fileType": "txt",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792385886/sibernote/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/coba",
+	"fileSize": 122,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T04:58:07.039Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T04:58:08.178Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5a4ae29bec93eb887726c"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "coba",
+	"fileType": "txt",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792385886/sibernote/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/coba",
+	"fileSize": 122,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T05:03:42.099Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T05:03:43.164Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5a67229bec93eb887726e"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "coba",
+	"fileType": "txt",
+	"fileUrl": "https://res.cloudinary.com/cmrlzkep/raw/upload/v1792385886/sibernote/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/coba",
+	"fileSize": 122,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T05:11:14.013Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T05:11:14.802Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5bd4743df862d93cb2926"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "ini teks txt",
+	"fileType": "txt",
+	"fileUrl": "https://43.129.49.191/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/coba.txt",
+	"fileSize": 122,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T06:48:39.895Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-20T00:29:36.174Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5bd6343df862d93cb2928"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "Contoh_TuRi2",
+	"fileType": "pdf",
+	"fileUrl": "https://43.129.49.191/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/Contoh_TuRi2.pdf",
+	"fileSize": 128745,
+	"totalPages": 3,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T06:49:07.736Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T06:49:08.926Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5bfd2c4b5eace4cb05894"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "Tugas_TuRi2",
+	"fileType": "docx",
+	"fileUrl": "https://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/Tugas_TuRi2.docx",
+	"fileSize": 38553,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T06:59:30.942Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T06:59:32.507Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5c14e0bcf362e56bc0416"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "diabetes_risk_comparative_study_citations_fixed",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/diabetes_risk_comparative_study_citations_fixed.pdf",
+	"fileSize": 490053,
+	"totalPages": 8,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T07:05:50.881Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T07:05:53.229Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5c51d18ba36554839c18d"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046.pdf",
+	"fileSize": 1048699,
+	"totalPages": 5,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T07:22:05.662Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T07:22:06.965Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5c632ffcde039ac986e21"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan",
+	"fileType": "pdf",
+	"fileUrl": "https://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan.pdf",
+	"fileSize": 920528,
+	"totalPages": 20,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T07:26:42.484Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T07:26:44.913Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5c6a8f92aaa5498450181"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "Algo_II_Pertemuan_13_compressed",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/Algo_II_Pertemuan_13_compressed.pdf",
+	"fileSize": 3962577,
+	"totalPages": 19,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T07:28:40.843Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T07:29:50.014Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad61306f0b8b6a2c3fb11d8"
+	},
+	"notebookId": {
+		"$oid": "6ad57e7e0a92f0d939078017"
+	},
+	"title": "2._Memahami-Data-dan-Sumber-Data",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf59846154bf9834ca8742/6ad57e7e0a92f0d939078017/2._Memahami-Data-dan-Sumber-Data.pdf",
+	"fileSize": 850937,
+	"totalPages": 15,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T12:54:30.392Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T12:54:32.885Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad623aff0b8b6a2c3fb11eb"
+	},
+	"notebookId": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"title": "07._Load_Balancing",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ad429350a92f0d939078008/6ad429a80a92f0d93907800c/07._Load_Balancing.pdf",
+	"fileSize": 6599261,
+	"totalPages": 34,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T14:05:35.739Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T14:05:40.496Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad623c0f0b8b6a2c3fb120e"
+	},
+	"notebookId": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"title": "PEMBAGIAN_TUGAS_PEMOB-KEL2",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ad429350a92f0d939078008/6ad429a80a92f0d93907800c/PEMBAGIAN_TUGAS_PEMOB-KEL2.docx",
+	"fileSize": 127531,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T14:05:52.716Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T14:05:55.993Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad623d8f0b8b6a2c3fb1213"
+	},
+	"notebookId": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"title": "Biru_Tua_Biru_Muda_Dan_Putih_Modern_Korporat_Laporan_PKL_Presentasi",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ad429350a92f0d939078008/6ad429a80a92f0d93907800c/Biru_Tua_Biru_Muda_Dan_Putih_Modern_Korporat_Laporan_PKL_Presentasi.pptx",
+	"fileSize": 2982491,
+	"totalPages": 10,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T14:06:16.663Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T14:06:50.637Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad626b8f0b8b6a2c3fb1221"
+	},
+	"notebookId": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"title": "demo_sprint",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ad429350a92f0d939078008/6ad429a80a92f0d93907800c/demo_sprint.pdf",
+	"fileSize": 151923,
+	"totalPages": 26,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T14:18:32.186Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T14:18:34.37Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad66ec7f0b8b6a2c3fb1244"
+	},
+	"notebookId": {
+		"$oid": "6ad57e7e0a92f0d939078017"
+	},
+	"title": "QUIZ_BEFORE_UTS",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf59846154bf9834ca8742/6ad57e7e0a92f0d939078017/QUIZ_BEFORE_UTS.pdf",
+	"fileSize": 211743,
+	"totalPages": 5,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-19T19:25:59.089Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T19:26:00.278Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad6b58ef0b8b6a2c3fb124e"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "EDA_Diamonds",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/EDA_Diamonds.pptx",
+	"fileSize": 486860,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-20T00:27:58.158Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-20T00:28:03.903Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae2e85ae434390d6fef36d4"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "koulden",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Materi_1_-_Pengenalan_Cloud_Computing.pdf",
+	"fileSize": 794842,
+	"totalPages": 18,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-29T06:31:54.979Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-08T17:34:23.883Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae2fa11e434390d6fef36ef"
+	},
+	"notebookId": {
+		"$oid": "6ac83fa06b7627b5bcf3ef4b"
+	},
+	"title": "UTS_Anvisdat_Judul_dan_Kesimpulan",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6ac83fa06b7627b5bcf3ef4b/UTS_Anvisdat_Judul_dan_Kesimpulan.docx",
+	"fileSize": 11265,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-29T07:47:29.862Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-29T07:47:30.83Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4370582dc4a0fa5da0db2"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"title": "Sistem_Pendukung_Keputusan",
+	"fileType": "docx",
+	"fileUrl": "https://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6ac3d27e7b48b1651456df6c/Sistem_Pendukung_Keputusan.docx",
+	"fileSize": 17862,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-30T06:19:49.142Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:19:50.443Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae489db561c70652cb671a5"
+	},
+	"notebookId": {
+		"$oid": "6ae489ae561c70652cb671a4"
+	},
+	"title": "5C_2488010014_Sabbicarel_Edward_Piris",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6ae48942561c70652cb671a1/6ae489ae561c70652cb671a4/5C_2488010014_Sabbicarel_Edward_Piris.pdf",
+	"fileSize": 3253579,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-30T12:13:15.749Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T12:14:13.995Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4a56196414f49fa5094ff"
+	},
+	"notebookId": {
+		"$oid": "6ae4a51696414f49fa5094fd"
+	},
+	"title": "UTS_Praktek-Muhammad_'Arif_Nur_Shidiq(2488010022)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae4a4f396414f49fa5094fa/6ae4a51696414f49fa5094fd/UTS_Praktek-Muhammad_'Arif_Nur_Shidiq(2488010022).pdf",
+	"fileSize": 518962,
+	"totalPages": 9,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-30T14:10:41.409Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T14:10:44.437Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae545b2c640a051d62c4623"
+	},
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"title": "2488010054_KamalulIman_5C",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5449fc640a051d62c461e/6ae54598c640a051d62c4622/2488010054_KamalulIman_5C.pdf",
+	"fileSize": 73736,
+	"totalPages": 3,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-31T01:34:42.268Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T01:34:43.366Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae59f5658a69f9798c4cb55"
+	},
+	"notebookId": {
+		"$oid": "6ae59e6558a69f9798c4cb53"
+	},
+	"title": "For Tourist",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae59da658a69f9798c4cb4f/6ae59e6558a69f9798c4cb53/UTS_ANVISDAT_CHANTIKA_MAHARANI_2488010080_5C.pdf",
+	"fileSize": 620857,
+	"totalPages": 17,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-31T07:57:10.692Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T07:57:42.622Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c1de58a69f9798c4cb76"
+	},
+	"notebookId": {
+		"$oid": "6ae5c11158a69f9798c4cb73"
+	},
+	"title": "isma",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5c0a958a69f9798c4cb70/6ae5c11158a69f9798c4cb73/P9-Pemodelan_Proses_Sistem_Menggunakan_Activity_Diagram.pdf",
+	"fileSize": 1990491,
+	"totalPages": 23,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-31T10:24:30.686Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:25:02.182Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c45558a69f9798c4cb97"
+	},
+	"notebookId": {
+		"$oid": "6ae5c3a558a69f9798c4cb94"
+	},
+	"title": "lalaki",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5c36258a69f9798c4cb91/6ae5c3a558a69f9798c4cb94/5._Pemodelan_dan_Analisis.pdf",
+	"fileSize": 230602,
+	"totalPages": 14,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-31T10:35:01.534Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:35:25.711Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5e19dd46762f251103dcb"
+	},
+	"notebookId": {
+		"$oid": "6ae5e18bd46762f251103dca"
+	},
+	"title": "SPK",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6ae5e0bbd46762f251103dc7/6ae5e18bd46762f251103dca/5C_2488010014_Sabbicarel_Edward_Piris.pdf",
+	"fileSize": 3253579,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-10-31T12:39:57.614Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T12:48:43.943Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6b52858a69f9798c4cbc8"
+	},
+	"notebookId": {
+		"$oid": "6ae5e31b58a69f9798c4cbaf"
+	},
+	"title": "Materi_8_-_UTS_Cloud_Computing_-_Abdun_Wijaya",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5e0bbd46762f251103dc7/6ae5e31b58a69f9798c4cbaf/Materi_8_-_UTS_Cloud_Computing_-_Abdun_Wijaya.docx",
+	"fileSize": 234852,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-01T03:42:32.23Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T03:42:34.165Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6b5b558a69f9798c4cbcc"
+	},
+	"notebookId": {
+		"$oid": "6ae5e31b58a69f9798c4cbaf"
+	},
+	"title": "UTS_Sabbicarel_Edward_Piris_compressed",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5e0bbd46762f251103dc7/6ae5e31b58a69f9798c4cbaf/UTS_Sabbicarel_Edward_Piris_compressed.pdf",
+	"fileSize": 1857250,
+	"totalPages": 14,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-01T03:44:53.952Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T03:45:44.273Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7001e58a69f9798c4cbe5"
+	},
+	"notebookId": {
+		"$oid": "6ae5ae7e58a69f9798c4cb6d"
+	},
+	"title": "contoh_tanpa_bab",
+	"fileType": "txt",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5449fc640a051d62c461e/6ae5ae7e58a69f9798c4cb6d/contoh_tanpa_bab.txt",
+	"fileSize": 5382,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-01T09:02:22.717Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:02:23.55Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae701bc58a69f9798c4cbeb"
+	},
+	"notebookId": {
+		"$oid": "6ae701b758a69f9798c4cbea"
+	},
+	"title": "contoh_tanpa_bab",
+	"fileType": "txt",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae5449fc640a051d62c461e/6ae701b758a69f9798c4cbea/contoh_tanpa_bab.txt",
+	"fileSize": 5382,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-01T09:09:16.743Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:09:17.585Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae83452695a975b482d0ffd"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_(2)_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_(2)_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T06:57:22.364Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T06:57:24.444Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae834c5695a975b482d0fff"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T06:59:17.829Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T06:59:18.72Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae834f5695a975b482d1001"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_(7)",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_(7).pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:00:05.892Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:00:06.625Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e6695a975b482d1003"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:06.217Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.465Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e6695a975b482d1004"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:06.454Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.433Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e6695a975b482d1005"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:06.599Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.926Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e6695a975b482d1006"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:06.799Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.477Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e7695a975b482d1007"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:07.014Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.431Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e7695a975b482d1008"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:07.417Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.484Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e7695a975b482d1009"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:07.622Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.521Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e7695a975b482d100a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:07.88Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.619Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e8695a975b482d100b"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:08.091Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.768Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e8695a975b482d100c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:08.225Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:08.99Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e8695a975b482d1016"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:08.853Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:09.479Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d1018"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.052Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:09.644Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d1019"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.213Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.007Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d101a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.352Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.029Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d101c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.451Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.024Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d101d"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.546Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.095Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d101f"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.642Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.248Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d1020"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.739Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.392Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d1021"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.839Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.073Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835e9695a975b482d1023"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:09.954Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.49Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1027"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.079Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.633Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1028"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.209Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.776Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d102a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.335Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:10.9Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d102c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.432Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.003Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d102e"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.522Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.034Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1030"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.627Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.23Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1032"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.766Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.286Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1034"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.857Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.394Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ea695a975b482d1036"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:10.961Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.466Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1039"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.068Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.589Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d103a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.164Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.701Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d103d"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.258Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.8Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d103e"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.348Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:11.91Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1041"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.464Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.014Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1043"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.565Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.091Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1045"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.666Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.214Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1047"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.816Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.309Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835eb695a975b482d1049"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:11.909Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.451Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d104b"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.018Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.523Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d104d"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.112Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.635Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d104f"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.209Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.84Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d1051"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.308Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.832Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d1053"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.411Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:12.943Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d1055"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.521Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.029Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d1057"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.625Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.162Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d1058"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.733Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.239Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d105b"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.83Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.355Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ec695a975b482d105d"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:12.952Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.46Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d105f"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.052Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.574Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1061"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.152Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.68Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1063"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.253Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.817Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1065"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.335Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.827Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1067"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.435Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:13.955Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1068"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.523Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.072Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d106a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.626Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.175Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d106c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.741Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.252Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d106f"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.837Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.343Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ed695a975b482d1071"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:13.931Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.467Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1072"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.016Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.557Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1074"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.112Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.633Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1076"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.198Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.71Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1078"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.298Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.844Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d107a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.391Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:14.917Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d107c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.483Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.04Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d107e"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.573Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.068Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1081"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.671Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.834Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1082"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.766Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.31Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1085"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.893Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.404Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ee695a975b482d1086"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:14.979Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.522Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d1089"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.084Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.67Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d108a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.184Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.707Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d108c"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.288Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.813Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d108e"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.386Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:15.912Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d108f"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.48Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.714Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d1091"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.573Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.31Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d1094"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.692Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.243Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d1096"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.793Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.326Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835ef695a975b482d1099"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:15.893Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.422Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d109a"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.058Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.634Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d109e"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.308Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:16.825Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d10a0"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.443Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.033Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d10a3"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.668Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.223Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d10a5"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.802Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.392Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f0695a975b482d10a6"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:16.905Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.439Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10a8"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.077Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.656Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10aa"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.238Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.936Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10ad"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.426Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:17.947Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10ae"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.525Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.04Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10b0"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.674Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.194Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10b1"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.756Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.272Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10b2"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.838Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.41Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f1695a975b482d10b5"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:17.946Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.594Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10b7"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.035Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.606Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10b8"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.139Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.646Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10ba"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.23Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.781Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10bc"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.317Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:18.813Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10bf"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.512Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:19.071Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10c2"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.66Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:19.17Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10c4"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.753Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:19.251Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae835f2695a975b482d10c6"
+	},
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"title": "Document_15_-_Copy_-_Copy",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae764a19602405cf77cb913/Document_15_-_Copy_-_Copy.pdf",
+	"fileSize": 15552,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T07:04:18.841Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T07:04:19.34Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae85655c95eba75a153afd8"
+	},
+	"notebookId": {
+		"$oid": "6ae85637c95eba75a153afd7"
+	},
+	"title": "5._Pemodelan_dan_Analisis",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae854c0c95eba75a153afd1/6ae85637c95eba75a153afd7/5._Pemodelan_dan_Analisis.pdf",
+	"fileSize": 230602,
+	"totalPages": 14,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T09:22:29.368Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:22:33.197Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8ded9f6cede111911e0f1"
+	},
+	"notebookId": {
+		"$oid": "6ae8de25c95eba75a153aff3"
+	},
+	"title": "ASU",
+	"fileType": "pdf",
+	"fileUrl": "http://localhost:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae8de25c95eba75a153aff3/Basis_data.pdf",
+	"fileSize": 42936,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-02T19:04:57.589Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-10T08:56:38.415Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae955e1c95eba75a153b01c"
+	},
+	"notebookId": {
+		"$oid": "6ae955d5c95eba75a153b01b"
+	},
+	"title": "Tugas_TuRi_3-Maddinatul_Dzahra-2488010058",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae95233c95eba75a153b017/6ae955d5c95eba75a153b01b/Tugas_TuRi_3-Maddinatul_Dzahra-2488010058.pdf",
+	"fileSize": 197291,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T03:32:49.165Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T03:32:50.38Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9d687c95eba75a153b072"
+	},
+	"notebookId": {
+		"$oid": "6ae9d65fc95eba75a153b06e"
+	},
+	"title": "Materi_7_-_Review_UTS",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae9d629c95eba75a153b06b/6ae9d65fc95eba75a153b06e/Materi_7_-_Review_UTS.pptx",
+	"fileSize": 688827,
+	"totalPages": 33,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T12:41:43.042Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T12:41:48.672Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e15dc95eba75a153b0c0"
+	},
+	"notebookId": {
+		"$oid": "6ae9e120c95eba75a153b0bf"
+	},
+	"title": "LKM_Tugas_2",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae95233c95eba75a153b017/6ae9e120c95eba75a153b0bf/LKM_Tugas_2.docx",
+	"fileSize": 2462021,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T13:27:57.725Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:28:25.814Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e610c95eba75a153b0d3"
+	},
+	"notebookId": {
+		"$oid": "6ae9db5bc95eba75a153b0a3"
+	},
+	"title": "PPT_Pertemuan_9_Clustering_KMeans",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae9d664c95eba75a153b06f/6ae9db5bc95eba75a153b0a3/PPT_Pertemuan_9_Clustering_KMeans.pdf",
+	"fileSize": 284182,
+	"totalPages": 13,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T13:48:00.839Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:48:02.807Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e772c95eba75a153b0e4"
+	},
+	"notebookId": {
+		"$oid": "6ae9db5bc95eba75a153b0a3"
+	},
+	"title": "PPT_Pertemuan_9_Clustering_KMeans",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae9d664c95eba75a153b06f/6ae9db5bc95eba75a153b0a3/PPT_Pertemuan_9_Clustering_KMeans.pptx",
+	"fileSize": 302284,
+	"totalPages": 13,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T13:53:54.061Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:53:57.016Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9f43dc95eba75a153b10c"
+	},
+	"notebookId": {
+		"$oid": "6ae9eb27c95eba75a153b102"
+	},
+	"title": "Modul_Login_(UJI_2)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae9d860c95eba75a153b095/6ae9eb27c95eba75a153b102/Modul_Login_(UJI_2).pdf",
+	"fileSize": 4428728,
+	"totalPages": 47,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T14:48:29.318Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:50:13.871Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9f71ac95eba75a153b13e"
+	},
+	"notebookId": {
+		"$oid": "6ae9eb27c95eba75a153b102"
+	},
+	"title": "uuuuu",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ae9d860c95eba75a153b095/6ae9eb27c95eba75a153b102/2488010030_Ibrahim_Hilal_5C.pdf",
+	"fileSize": 86269,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-03T15:00:42.453Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T15:15:04.541Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeac74ac95eba75a153b191"
+	},
+	"notebookId": {
+		"$oid": "6ae4384182dc4a0fa5da0dbb"
+	},
+	"title": "JavaScript_Developer",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6ae4384182dc4a0fa5da0dbb/JavaScript_Developer.pdf",
+	"fileSize": 11118612,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_tokens, limit: 30000, model: gemini-embedding-1.0, description: Embed content tokens per minute limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 59.801922692s. [{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Embed content tokens per minute limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/embed_content_free_tier_tokens\",\"quotaId\":\"EmbedContentTokensPerMinutePerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-embedding-1.0\"},\"quotaValue\":\"30000\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"59s\"}])",
+	"createdAt": {
+		"$date": "2026-11-04T05:48:58.824Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T05:49:00.21Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeacc0d1351918ceda8010b"
+	},
+	"notebookId": {
+		"$oid": "6ae4384182dc4a0fa5da0dbb"
+	},
+	"title": "JavaScript_Developer",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6ae4384182dc4a0fa5da0dbb/JavaScript_Developer.pdf",
+	"fileSize": 11118612,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Gagal memproses dokumen, silakan coba lagi. ([GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_tokens, limit: 30000, model: gemini-embedding-1.0, description: Embed content tokens per minute limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 41.310917164s. [{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Embed content tokens per minute limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/embed_content_free_tier_tokens\",\"quotaId\":\"EmbedContentTokensPerMinutePerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-embedding-1.0\"},\"quotaValue\":\"30000\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"41s\"}])",
+	"createdAt": {
+		"$date": "2026-11-04T06:09:17.091Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T06:09:18.711Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeacdf81351918ceda8010c"
+	},
+	"notebookId": {
+		"$oid": "6ae4384182dc4a0fa5da0dbb"
+	},
+	"title": "LAPORAN_TUGAS_TURUNAN_(TuTur)_1",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6ae4384182dc4a0fa5da0dbb/LAPORAN_TUGAS_TURUNAN_(TuTur)_1.pdf",
+	"fileSize": 1381606,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-04T06:17:28.621Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T06:17:30.366Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aead6a81351918ceda80117"
+	},
+	"notebookId": {
+		"$oid": "6ae85965c95eba75a153aff2"
+	},
+	"title": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae85965c95eba75a153aff2/BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL.docx",
+	"fileSize": 3709321,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-04T06:54:32.305Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T06:55:38.252Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeadfb5ed1de3ada065b1b6"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3c058a69f9798c4cc1a"
+	},
+	"title": "JavaScript Developer Aseli",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3c058a69f9798c4cc1a/JavaScript_Developer.pdf",
+	"fileSize": 11118612,
+	"totalPages": 150,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-04T07:33:09.186Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T06:01:50.024Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeaf023ed1de3ada065b25c"
+	},
+	"notebookId": {
+		"$oid": "6aeaef55ed1de3ada065b259"
+	},
+	"title": "PPT_Pertemuan_9_Clustering_KMeans",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6aeaef15ed1de3ada065b256/6aeaef55ed1de3ada065b259/PPT_Pertemuan_9_Clustering_KMeans.pptx",
+	"fileSize": 302284,
+	"totalPages": 13,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-04T08:43:15.937Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T08:43:18.978Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeb083ded1de3ada065b276"
+	},
+	"notebookId": {
+		"$oid": "6aeb0753ed1de3ada065b274"
+	},
+	"title": "2488010022_Muhammad_'Arif_Nur_Shidiq_5C",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6aeb06aced1de3ada065b26f/6aeb0753ed1de3ada065b274/2488010022_Muhammad_'Arif_Nur_Shidiq_5C.pdf",
+	"fileSize": 109654,
+	"totalPages": 2,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-04T10:26:05.353Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T10:26:06.257Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aed837637f7d32470c6e3ab"
+	},
+	"notebookId": {
+		"$oid": "6adef7a5b707ce5f71aa7a68"
+	},
+	"title": "Arif_2488010046",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6adef7a5b707ce5f71aa7a68/Arif_2488010046.pptx",
+	"fileSize": 2174180,
+	"totalPages": 11,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-06T07:36:22.906Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-06T07:36:26.322Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aedc29c37f7d32470c6e3c5"
+	},
+	"notebookId": {
+		"$oid": "6aedc28c37f7d32470c6e3c4"
+	},
+	"title": "10._Metode_WP",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6aedc25237f7d32470c6e3c1/6aedc28c37f7d32470c6e3c4/10._Metode_WP.pdf",
+	"fileSize": 332204,
+	"totalPages": 14,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-06T12:05:48.43Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-06T12:05:52.063Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af0b2e037f7d32470c6e3ff"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "rafi",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/36-612_Agile_Estimating_and_Planning_by_Mike_Cohn.pdf",
+	"fileSize": 2012020,
+	"totalPages": 312,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-08T17:35:28.707Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-10T02:01:54.868Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af0b32837f7d32470c6e400"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Daily",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/2020-Scrum-Guide-US.pdf",
+	"fileSize": 254353,
+	"totalPages": 14,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-08T17:36:40.282Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-08T17:38:07.364Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af14a11f96107d3a71f15bd"
+	},
+	"notebookId": {
+		"$oid": "6ae8e051c95eba75a153affc"
+	},
+	"title": "Dokumen_Abjad_A-Z",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae8e051c95eba75a153affc/Dokumen_Abjad_A-Z.docx",
+	"fileSize": 36723,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T04:20:33.845Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T04:20:34.268Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af14a26f96107d3a71f15be"
+	},
+	"notebookId": {
+		"$oid": "6ae8e051c95eba75a153affc"
+	},
+	"title": "Penyelesaian_Tugas_Kepala_Lab",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae8e051c95eba75a153affc/Penyelesaian_Tugas_Kepala_Lab.pdf",
+	"fileSize": 198479,
+	"totalPages": 2,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-09T04:20:54.023Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T04:20:55.155Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af161e5355140a4f24893f5"
+	},
+	"notebookId": {
+		"$oid": "6af14fccf96107d3a71f15c4"
+	},
+	"title": "Dokumen_Abjad_A-Z_30_huruf_1",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6af14fccf96107d3a71f15c4/Dokumen_Abjad_A-Z_30_huruf_1.pdf",
+	"fileSize": 65784,
+	"totalPages": 26,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-09T06:02:13.89Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T06:02:32.087Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af18869355140a4f2489412"
+	},
+	"notebookId": {
+		"$oid": "6ae44c0196414f49fa5094f6"
+	},
+	"title": "notulensi_sprint_planning",
+	"fileType": "txt",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ae44c0196414f49fa5094f6/notulensi_sprint_planning.txt",
+	"fileSize": 28,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-09T08:46:33.953Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T08:46:34.52Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f64c355140a4f248942f"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "dokumen_huruf_a_10_kata",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/dokumen_huruf_a_10_kata.docx",
+	"fileSize": 36643,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:35:24.68Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:35:25.076Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f706355140a4f2489436"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul.docx",
+	"fileSize": 6532,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:38:30.842Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:38:30.912Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f71f355140a4f2489437"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(1)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(1).docx",
+	"fileSize": 6532,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:38:55.264Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:38:55.303Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f735355140a4f2489438"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(2)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(2).docx",
+	"fileSize": 6532,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:39:17.225Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:39:17.264Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f755355140a4f2489439"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(3)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(3).docx",
+	"fileSize": 6533,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:39:49.937Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:39:49.974Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f78b355140a4f248943c"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(4)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(4).docx",
+	"fileSize": 6545,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:40:43.408Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:40:43.458Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f7a9355140a4f248943d"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(5)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(5).docx",
+	"fileSize": 6545,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:41:13.792Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:41:13.824Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f7be355140a4f248943e"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(6)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(6).docx",
+	"fileSize": 6545,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:41:34.033Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:41:34.069Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1f851355140a4f2489443"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Dokumen_tanpa_judul_(8)",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Dokumen_tanpa_judul_(8).docx",
+	"fileSize": 6544,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-09T16:44:01.972Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T16:44:02.036Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1ffda355140a4f2489445"
+	},
+	"notebookId": {
+		"$oid": "6ae8e051c95eba75a153affc"
+	},
+	"title": "test_19_kata_a",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae8e051c95eba75a153affc/test_19_kata_a.docx",
+	"fileSize": 36584,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-09T17:16:10.79Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T17:16:11.712Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af43c565f9db677a2f7a0a8"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3c058a69f9798c4cc1a"
+	},
+	"title": "Load Balancing",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3c058a69f9798c4cc1a/07._Load_Balancing.pdf",
+	"fileSize": 6599261,
+	"totalPages": 34,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-11T09:58:46.883Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T06:01:15.451Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af51bb95f9db677a2f7a0cd"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "TuTurBatinku",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/TuTur2_APSI_2488010022_Muhammad_'Arif_Nur_Shidiq.pdf",
+	"fileSize": 220356,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-12T01:51:53.765Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-12T14:34:30.422Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af589475f810d9345a03298"
+	},
+	"notebookId": {
+		"$oid": "6aedc28c37f7d32470c6e3c4"
+	},
+	"title": "P11-Perancangan,_Input,_Output,_IA,_dan_Navigasi",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6aedc25237f7d32470c6e3c1/6aedc28c37f7d32470c6e3c4/P11-Perancangan,_Input,_Output,_IA,_dan_Navigasi.pdf",
+	"fileSize": 2027274,
+	"totalPages": 33,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-12T09:39:19.314Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-12T09:39:52.615Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af679b35f810d9345a032f0"
+	},
+	"notebookId": {
+		"$oid": "6af673965f810d9345a032bf"
+	},
+	"title": "186610266",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6af673965f810d9345a032bf/186610266.pdf",
+	"fileSize": 3277775,
+	"totalPages": 55,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-13T02:45:07.943Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T02:46:09.346Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af68f214798bfb625a02578"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3ac58a69f9798c4cc16"
+	},
+	"title": "SiberNote_TOC_Test_Document",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3ac58a69f9798c4cc16/SiberNote_TOC_Test_Document.docx",
+	"fileSize": 40873,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-13T04:16:33.995Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T04:16:47.745Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af74c4a848b262c13d31914"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Dokumentasi_FE_Penyelesaian_bug",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Dokumentasi_FE_Penyelesaian_bug.docx",
+	"fileSize": 44453,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-13T17:43:38.548Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T17:43:41.718Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af74ce1848b262c13d31916"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Dokumentasi_FE_Penyelesaian_bug",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Dokumentasi_FE_Penyelesaian_bug.docx",
+	"fileSize": 44453,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-13T17:46:09.424Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T17:46:12.028Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af74cfd848b262c13d31918"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Dokumentasi_FE_Penyelesaian_bug",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Dokumentasi_FE_Penyelesaian_bug.docx",
+	"fileSize": 44453,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-13T17:46:37.384Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T17:46:40.276Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af9efb1848b262c13d31929"
+	},
+	"notebookId": {
+		"$oid": "6af6d0136115ba0bc4edf614"
+	},
+	"title": "pmbok-guide--underneath-the-surface--mobile_(1)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6af6d0136115ba0bc4edf614/pmbok-guide--underneath-the-surface--mobile_(1).pdf",
+	"fileSize": 577845,
+	"totalPages": 223,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T17:45:21.618Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T17:48:31.503Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af9f041848b262c13d3192c"
+	},
+	"notebookId": {
+		"$oid": "6af1ffe6355140a4f2489447"
+	},
+	"title": "TuTur2_APSI_2488010055_EuisFahiraYuningsih",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6af1ffe6355140a4f2489447/TuTur2_APSI_2488010055_EuisFahiraYuningsih.docx",
+	"fileSize": 40383,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T17:47:45.501Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T17:47:47.115Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa34eb848b262c13d31a18"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "TuTur2_APSI_2488010055_EuisFahiraYuningsih",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/TuTur2_APSI_2488010055_EuisFahiraYuningsih.docx",
+	"fileSize": 40383,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:40:43.535Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:40:45.076Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa34fc848b262c13d31a3b"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "TuRi3_SabbicarelEdwardPiris_2488010014_(1)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/TuRi3_SabbicarelEdwardPiris_2488010014_(1).pdf",
+	"fileSize": 348812,
+	"totalPages": 6,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:41:00.491Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:41:02.477Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa35b6848b262c13d31a42"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "Modul_Ringkasan_per_Bab",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/Modul_Ringkasan_per_Bab.pdf",
+	"fileSize": 1352830,
+	"totalPages": 13,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:44:06.128Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:46:09.245Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa35b9848b262c13d31a43"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "42a._Desain_Pembuatan_Flashcard",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/42a._Desain_Pembuatan_Flashcard.pdf",
+	"fileSize": 923592,
+	"totalPages": 10,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:44:09.109Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:46:04.48Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa35bc848b262c13d31a44"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "ReviewRingkasan_per_Bab",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/ReviewRingkasan_per_Bab.pdf",
+	"fileSize": 614512,
+	"totalPages": 6,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:44:12.514Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:45:35.327Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa35c0848b262c13d31a45"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "ReviewRingkasan_per_Bab",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/ReviewRingkasan_per_Bab.pdf",
+	"fileSize": 614512,
+	"totalPages": 6,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:44:16.647Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:45:42.626Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa35ca848b262c13d31a46"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"title": "Dokumentasi_Sprint_3",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6afa34a7848b262c13d31a15/Dokumentasi_Sprint_3.docx",
+	"fileSize": 748013,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-15T22:44:26.359Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:45:36.109Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5400848b262c13d31a6d"
+	},
+	"notebookId": {
+		"$oid": "6af6d0136115ba0bc4edf614"
+	},
+	"title": "Proposal_Proyek_Akhir_(1)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6af6d0136115ba0bc4edf614/Proposal_Proyek_Akhir_(1).pdf",
+	"fileSize": 237108,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-16T00:53:20.539Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T00:53:22.564Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5693848b262c13d31a75"
+	},
+	"notebookId": {
+		"$oid": "6af6d0136115ba0bc4edf614"
+	},
+	"title": "Dokumentasi_Sprint_3",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6af6d0136115ba0bc4edf614/Dokumentasi_Sprint_3.docx",
+	"fileSize": 748013,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-16T01:04:19.164Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T01:04:30.146Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5ad41de626fea7266b4d"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3bb58a69f9798c4cc19"
+	},
+	"title": "Untitled_document",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3bb58a69f9798c4cc19/Untitled_document.pdf",
+	"fileSize": 10923,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-16T01:22:28.687Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T01:22:37.243Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5c74b1fdb65386b1e906"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"title": "Untitled_document",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3b458a69f9798c4cc17/Untitled_document.pdf",
+	"fileSize": 10923,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-16T01:29:24.091Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T01:29:35.492Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5d5ec1e3ba489e18ba9b"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"title": "Untitled_document",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3b458a69f9798c4cc17/Untitled_document.pdf",
+	"fileSize": 10923,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-16T01:33:18.628Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T01:33:27.399Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa5e10c1e3ba489e18ba9c"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"title": "Untitled_document",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3b458a69f9798c4cc17/Untitled_document.pdf",
+	"fileSize": 10923,
+	"totalPages": 0,
+	"parseStatus": "error",
+	"parseError": "Tidak ada konten yang dapat diekstrak dari dokumen ini.",
+	"createdAt": {
+		"$date": "2026-11-16T01:36:16.612Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T01:36:22.186Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa9c0392f7e4c0206f925a"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"title": "SiberNote_Uji_Per_Bab",
+	"fileType": "txt",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3b458a69f9798c4cc17/SiberNote_Uji_Per_Bab.txt",
+	"fileSize": 11344,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-16T06:00:35.321Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T06:00:36.315Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afaab89e49b22836c172a0e"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "00_proposal",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/00_proposal.pdf",
+	"fileSize": 4278227,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-16T07:06:49.488Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T07:06:52.318Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afaab8fe49b22836c172a16"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Machine_Learning_pt._2",
+	"fileType": "txt",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Machine_Learning_pt._2.txt",
+	"fileSize": 1514,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-16T07:06:55.565Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T07:06:56.249Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afbfced9a87dbea6f326828"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "BNA_Ruang_Tulis_Advokasi",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/BNA_Ruang_Tulis_Advokasi.docx",
+	"fileSize": 779332,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-17T07:06:21.985Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-17T07:06:37.273Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afe9a2c95a54c9b89d3ed3c"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "TuTur2_APSI_2488010046_Muhammad_Raffi",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/TuTur2_APSI_2488010046_Muhammad_Raffi.docx",
+	"fileSize": 230521,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-19T06:41:48.66Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-19T06:42:09.678Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afe9aba95a54c9b89d3ed3e"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "Arif_2488010046",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/Arif_2488010046.pptx",
+	"fileSize": 2174180,
+	"totalPages": 11,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-19T06:44:10.909Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-19T06:45:48.269Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afe9da37679fdbf1c30ad6b"
+	},
+	"notebookId": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"title": "TuTur_2-Class_Diagram",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abe18e2a2a9500936b83197/6abf5545fe72e6930afccacb/TuTur_2-Class_Diagram.pdf",
+	"fileSize": 119629,
+	"totalPages": 3,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-19T06:56:35.859Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-19T06:56:51.663Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afead3155b7f332df322760"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b758a69f9798c4cc18"
+	},
+	"title": "SiberNote_TOC_Test_Document",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ae7c3b758a69f9798c4cc18/SiberNote_TOC_Test_Document.docx",
+	"fileSize": 40873,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-19T08:02:57.445Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-19T08:02:59.432Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afffc2ed04597142cb1195a"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "EDA_Diamonds (1)",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/EDA_Diamonds (1).pptx",
+	"fileSize": 486860,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-20T07:52:14.686Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T07:52:33.011Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afffc69d04597142cb11962"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "00_proposal",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/00_proposal.pdf",
+	"fileSize": 205773,
+	"totalPages": 8,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-20T07:53:13.369Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T07:53:18.807Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b000095eb78671e444ce26f"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"title": "EDA_Diamonds (2)",
+	"fileType": "pptx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac365d337c9dce6f9fc258a/6ad5bd3e43df862d93cb2925/EDA_Diamonds (2).pptx",
+	"fileSize": 486860,
+	"totalPages": 7,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-20T08:11:01.747Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-20T08:11:08.917Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b03f36a722066cf52338f0f"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "23c._[FE]_Integrasi_Unggah_Foto_Profil",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/23c._[FE]_Integrasi_Unggah_Foto_Profil.pdf",
+	"fileSize": 873062,
+	"totalPages": 9,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-23T08:03:54.539Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T08:04:28.078Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b03f3c8722066cf52338f19"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "44a._Desain_Pembaruan_Password",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/44a._Desain_Pembaruan_Password.pdf",
+	"fileSize": 1548366,
+	"totalPages": 15,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-23T08:05:28.155Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T08:06:16.334Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b040288722066cf52338f2a"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "00_proposal",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/00_proposal.pdf",
+	"fileSize": 202146,
+	"totalPages": 5,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-23T09:08:24.566Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T09:08:40.439Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0403a3722066cf52338f30"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Document_18",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Document_18.pdf",
+	"fileSize": 17928,
+	"totalPages": 2,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-23T09:13:07.069Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T09:13:09.017Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0403a6722066cf52338f33"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Document_18 (1)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Document_18 (1).pdf",
+	"fileSize": 17928,
+	"totalPages": 2,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-23T09:13:10.859Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-23T09:13:12.057Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0d2bfcda70b26d16eee398"
+	},
+	"notebookId": {
+		"$oid": "6b0d2beeda70b26d16eee397"
+	},
+	"title": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6b0d227eda70b26d16eee393/6b0d2beeda70b26d16eee397/Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris.pdf",
+	"fileSize": 76643,
+	"totalPages": 4,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-30T07:55:40.65Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T07:55:42.003Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0d2c44da70b26d16eee39d"
+	},
+	"notebookId": {
+		"$oid": "6b0d2beeda70b26d16eee397"
+	},
+	"title": "Tugas_Metode_Entropy_Sabbicarel_Edward_Piris",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6b0d227eda70b26d16eee393/6b0d2beeda70b26d16eee397/Tugas_Metode_Entropy_Sabbicarel_Edward_Piris.pdf",
+	"fileSize": 172613,
+	"totalPages": 3,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-30T07:56:52.826Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T07:56:53.779Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0d3ebfda70b26d16eee3ab"
+	},
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"title": "Panduan_Pertemuan_13",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6ac35df7cf324932592457e4/6ad5a546a2ed8bae3029937e/Panduan_Pertemuan_13.pdf",
+	"fileSize": 313408,
+	"totalPages": 13,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-11-30T09:15:43.899Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T09:15:46.014Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0e1284a77c78e2a4da545e"
+	},
+	"notebookId": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"title": "Manual_Pertemuan_13_(1)",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6abf66ea0aec91cc29ac281e/6ae9d353c95eba75a153b06a/Manual_Pertemuan_13_(1).pdf",
+	"fileSize": 141148,
+	"totalPages": 12,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-12-01T00:19:16.926Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T00:19:19.747Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b1202185489a22024f44f5f"
+	},
+	"notebookId": {
+		"$oid": "6b1202085489a22024f44f5e"
+	},
+	"title": "Manual_Pertemuan_14",
+	"fileType": "pdf",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6b1201dd5489a22024f44f5b/6b1202085489a22024f44f5e/Manual_Pertemuan_14.pdf",
+	"fileSize": 154417,
+	"totalPages": 11,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-12-03T23:58:16.1Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-03T23:58:19.032Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b12053a5489a22024f44f85"
+	},
+	"notebookId": {
+		"$oid": "6b1202085489a22024f44f5e"
+	},
+	"title": "Panduan_Sidang_Pertemuan_15",
+	"fileType": "docx",
+	"fileUrl": "http://43.129.49.191:8080/uploads/documents/6b1201dd5489a22024f44f5b/6b1202085489a22024f44f5e/Panduan_Sidang_Pertemuan_15.docx",
+	"fileSize": 18301,
+	"totalPages": 1,
+	"parseStatus": "done",
+	"parseError": "",
+	"createdAt": {
+		"$date": "2026-12-04T00:11:38.298Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-04T00:11:39.706Z"
+	},
+	"__v": 0
+}]
+

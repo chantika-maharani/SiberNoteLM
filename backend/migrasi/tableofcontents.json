@@ -1,0 +1,1611 @@
+[{
+	"_id": {
+		"$oid": "6aeacf3df5c425c36834f3f2"
+	},
+	"notebookId": {
+		"$oid": "6ae4384182dc4a0fa5da0dbb"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Identitas Objek Studi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aeacdf81351918ceda8010c"
+			},
+			"documentTitle": "LAPORAN_TUGAS_TURUNAN_(TuTur)_1"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Instrumen Wawancara",
+			"pageStart": 2,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6aeacdf81351918ceda8010c"
+			},
+			"documentTitle": "LAPORAN_TUGAS_TURUNAN_(TuTur)_1"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Studi Dokumen",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6aeacdf81351918ceda8010c"
+			},
+			"documentTitle": "LAPORAN_TUGAS_TURUNAN_(TuTur)_1"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Identifikasi Sistem Awal",
+			"pageStart": 5,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6aeacdf81351918ceda8010c"
+			},
+			"documentTitle": "LAPORAN_TUGAS_TURUNAN_(TuTur)_1"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-04T06:22:53.06Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-04T06:22:53.059Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T06:22:53.06Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6aeae124f5c425c36834f5c9"
+	},
+	"notebookId": {
+		"$oid": "6ae85965c95eba75a153aff2"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Latar Belakang",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aead6a81351918ceda80117"
+			},
+			"documentTitle": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL"
+		},
+		{
+			"chapterNumber": 1.2,
+			"title": "Perumusan Masalah",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aead6a81351918ceda80117"
+			},
+			"documentTitle": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL"
+		},
+		{
+			"chapterNumber": 2.1,
+			"title": "Pengertian Daftar Isi, Sitasi, dan Fitur Microsoft Word",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aead6a81351918ceda80117"
+			},
+			"documentTitle": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL"
+		},
+		{
+			"chapterNumber": 3.3,
+			"title": "Fungsi dan Tujuan Sitasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aead6a81351918ceda80117"
+			},
+			"documentTitle": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Daftar Gambar dan Daftar Tabel",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6aead6a81351918ceda80117"
+			},
+			"documentTitle": "BUKUCARAMENYUSUNDAFTARISISITASIDAFTARGAMBARDANTABEL"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-04T07:39:16.444Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-04T07:39:16.444Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T07:39:16.444Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af18873caa5ace3288b1e50"
+	},
+	"notebookId": {
+		"$oid": "6ae44c0196414f49fa5094f6"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Notulensi Sprint Planning",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af18869355140a4f2489412"
+			},
+			"documentTitle": "notulensi_sprint_planning"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-09T08:46:43.794Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-09T08:46:43.794Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T08:46:43.794Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af2e45fcaa5ace3288b5d3c"
+	},
+	"notebookId": {
+		"$oid": "6adef7a5b707ce5f71aa7a68"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Identitas Jurnal",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Latar Belakang & Tujuan",
+			"pageStart": 3,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Karakteristik Dataset",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Tahap Preprocessing Data",
+			"pageStart": 5,
+			"pageEnd": 5,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Implementasi K-Means",
+			"pageStart": 6,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Hasil Klaster dan Interpretasi",
+			"pageStart": 7,
+			"pageEnd": 8,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 7,
+			"title": "Analisis Kritis",
+			"pageStart": 9,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 8,
+			"title": "Celah & Potensi Pengembangan",
+			"pageStart": 10,
+			"pageEnd": 10,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		},
+		{
+			"chapterNumber": 9,
+			"title": "Kesimpulan",
+			"pageStart": 11,
+			"pageEnd": 11,
+			"documentId": {
+				"$oid": "6aed837637f7d32470c6e3ab"
+			},
+			"documentTitle": "Arif_2488010046"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-10T09:31:11.98Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-10T09:31:11.98Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-10T09:31:11.98Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af67013caa5ace3288e7384"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3c058a69f9798c4cc1a"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Pendahuluan",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Penulisan Kode JavaScript",
+			"pageStart": 5,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Komentar Pada JavaScript",
+			"pageStart": 8,
+			"pageEnd": 8,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Tipe Data Number",
+			"pageStart": 9,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Tipe Data String",
+			"pageStart": 10,
+			"pageEnd": 10,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Variabel (let, const, var)",
+			"pageStart": 11,
+			"pageEnd": 13,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 7,
+			"title": "Operator",
+			"pageStart": 14,
+			"pageEnd": 18,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 8,
+			"title": "Array dan Object",
+			"pageStart": 20,
+			"pageEnd": 23,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 9,
+			"title": "If Expression dan Pop Up",
+			"pageStart": 24,
+			"pageEnd": 26,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 10,
+			"title": "Switch, Operator, dan Control Flow",
+			"pageStart": 27,
+			"pageEnd": 46,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 11,
+			"title": "Function",
+			"pageStart": 47,
+			"pageEnd": 63,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 12,
+			"title": "Destructuring, Strict Mode, dan Collection",
+			"pageStart": 64,
+			"pageEnd": 72,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 13,
+			"title": "Array Methods (Splice, Sorting, Joining)",
+			"pageStart": 73,
+			"pageEnd": 75,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 14,
+			"title": "Object Oriented Programming (OOP)",
+			"pageStart": 76,
+			"pageEnd": 100,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 15,
+			"title": "Error Handling",
+			"pageStart": 101,
+			"pageEnd": 106,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 16,
+			"title": "JavaScript Module",
+			"pageStart": 108,
+			"pageEnd": 120,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 17,
+			"title": "Document Object Model (DOM)",
+			"pageStart": 121,
+			"pageEnd": 140,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 18,
+			"title": "Asynchronous JavaScript (AJAX & Promise)",
+			"pageStart": 141,
+			"pageEnd": 150,
+			"documentId": {
+				"$oid": "6aeadfb5ed1de3ada065b1b6"
+			},
+			"documentTitle": "JavaScript_Developer"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Pembukaan dan Motivasi",
+			"pageStart": 1,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Konsep Fundamental Load Balancing",
+			"pageStart": 5,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Algoritma dan Strategi",
+			"pageStart": 11,
+			"pageEnd": 19,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Health Check dan Failover",
+			"pageStart": 20,
+			"pageEnd": 24,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Studi Kasus Industri",
+			"pageStart": 25,
+			"pageEnd": 29,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Diskusi Interaktif dan Kesimpulan",
+			"pageStart": 30,
+			"pageEnd": 34,
+			"documentId": {
+				"$oid": "6af43c565f9db677a2f7a0a8"
+			},
+			"documentTitle": "07._Load_Balancing"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-13T02:04:03.067Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-13T02:04:03.067Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T02:04:03.067Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af67a15caa5ace3288e73c9"
+	},
+	"notebookId": {
+		"$oid": "6af673965f810d9345a032bf"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Pendahuluan",
+			"pageStart": 14,
+			"pageEnd": 18,
+			"documentId": {
+				"$oid": "6af679b35f810d9345a032f0"
+			},
+			"documentTitle": "186610266"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Kajian Pustaka",
+			"pageStart": 19,
+			"pageEnd": 30,
+			"documentId": {
+				"$oid": "6af679b35f810d9345a032f0"
+			},
+			"documentTitle": "186610266"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Metode Penelitian",
+			"pageStart": 31,
+			"pageEnd": 36,
+			"documentId": {
+				"$oid": "6af679b35f810d9345a032f0"
+			},
+			"documentTitle": "186610266"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Hasil Penelitian",
+			"pageStart": 37,
+			"pageEnd": 52,
+			"documentId": {
+				"$oid": "6af679b35f810d9345a032f0"
+			},
+			"documentTitle": "186610266"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Kesimpulan dan Saran",
+			"pageStart": 53,
+			"pageEnd": 53,
+			"documentId": {
+				"$oid": "6af679b35f810d9345a032f0"
+			},
+			"documentTitle": "186610266"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-13T02:46:45.229Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-13T02:46:45.229Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T02:46:45.229Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af68ffbcaa5ace3288e7430"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3ac58a69f9798c4cc16"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Pendahuluan",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Analisis Kebutuhan",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Perancangan Sistem",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Implementasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Pengujian dan Evaluasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Kesimpulan dan Saran",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af68f214798bfb625a02578"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-13T04:20:11.372Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-13T04:20:11.365Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T04:20:11.372Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af9cef6ca3e48b4573a2518"
+	},
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Tuple and Dictionaries in Python",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Tipe Sequence (Sequence Type)",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Mutabilitas (Mutability)",
+			"pageStart": 3,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Tuples",
+			"pageStart": 5,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Dictionaries",
+			"pageStart": 10,
+			"pageEnd": 17,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Contoh Tuple-Dictionary",
+			"pageStart": 18,
+			"pageEnd": 19,
+			"documentId": {
+				"$oid": "6ac3d2aa7b48b1651456df6d"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Exploratory Data Analysis Dataset Diamonds",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Gambaran Dataset",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Distribusi Harga",
+			"pageStart": 3,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Pembersihan Outlier",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Hubungan Antar Fitur",
+			"pageStart": 5,
+			"pageEnd": 5,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Pemodelan: Linear Regression",
+			"pageStart": 6,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 7,
+			"title": "Kesimpulan & Langkah Lanjut",
+			"pageStart": 7,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6ac3d4f440593aa440e75339"
+			},
+			"documentTitle": "EDA_Diamonds(2)"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Konten acak",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5a67229bec93eb887726e"
+			},
+			"documentTitle": "coba"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Sistem Pendukung Keputusan (SPK)",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ae4370582dc4a0fa5da0db2"
+			},
+			"documentTitle": "Sistem_Pendukung_Keputusan"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-15T15:25:42.092Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-15T15:25:42.09Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T15:25:42.092Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6af9f063ca3e48b4573a2541"
+	},
+	"notebookId": {
+		"$oid": "6af1ffe6355140a4f2489447"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Identifikasi Kelas",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af9f041848b262c13d3192c"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Penentuan Atribut dan Tipe Data",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af9f041848b262c13d3192c"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Penentuan Hubungan Antarkelas dan Multiplicity",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af9f041848b262c13d3192c"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Visualisasi Class Diagram (Notasi UML)",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af9f041848b262c13d3192c"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Penjelasan Singkat Jawaban Soal",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6af9f041848b262c13d3192c"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-15T17:48:19.867Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-15T17:48:19.867Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T17:48:19.867Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6afa9c10ca3e48b4573a2903"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Pendahuluan",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa9c0392f7e4c0206f925a"
+			},
+			"documentTitle": "SiberNote_Uji_Per_Bab"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Komponen Sistem Informasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa9c0392f7e4c0206f925a"
+			},
+			"documentTitle": "SiberNote_Uji_Per_Bab"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Relasi Antar Tabel",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa9c0392f7e4c0206f925a"
+			},
+			"documentTitle": "SiberNote_Uji_Per_Bab"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Ancaman dan Pengendalian",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa9c0392f7e4c0206f925a"
+			},
+			"documentTitle": "SiberNote_Uji_Per_Bab"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-16T06:00:48.639Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-16T06:00:48.639Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T06:00:48.639Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6afaa24bca3e48b4573a2aa3"
+	},
+	"notebookId": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Identifikasi Kelas (3-5 Kelas Domain)",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34eb848b262c13d31a18"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Penentuan Atribut dan Tipe Data",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34eb848b262c13d31a18"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Penentuan Hubungan Antarkelas dan Multiplicity",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34eb848b262c13d31a18"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Visualisasi Class Diagram (Notasi UML)",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34eb848b262c13d31a18"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Penjelasan Singkat Jawaban Soal",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34eb848b262c13d31a18"
+			},
+			"documentTitle": "TuTur2_APSI_2488010055_EuisFahiraYuningsih"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Ringkasan Sistem",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa34fc848b262c13d31a3b"
+			},
+			"documentTitle": "TuRi3_SabbicarelEdwardPiris_2488010014_(1)"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Identifikasi Use Case",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6afa34fc848b262c13d31a3b"
+			},
+			"documentTitle": "TuRi3_SabbicarelEdwardPiris_2488010014_(1)"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Use Case Specification (3 Spesifikasi Utama)",
+			"pageStart": 3,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6afa34fc848b262c13d31a3b"
+			},
+			"documentTitle": "TuRi3_SabbicarelEdwardPiris_2488010014_(1)"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Integrasi Ringkasan per Bab",
+			"pageStart": 1,
+			"pageEnd": 13,
+			"documentId": {
+				"$oid": "6afa35b6848b262c13d31a42"
+			},
+			"documentTitle": "Modul_Ringkasan_per_Bab"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Desain Pembuatan Flashcard",
+			"pageStart": 1,
+			"pageEnd": 10,
+			"documentId": {
+				"$oid": "6afa35b9848b262c13d31a43"
+			},
+			"documentTitle": "42a._Desain_Pembuatan_Flashcard"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Desain Ringkasan per Bab",
+			"pageStart": 1,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6afa35c0848b262c13d31a45"
+			},
+			"documentTitle": "ReviewRingkasan_per_Bab"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Dokumentasi Sprint 3",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afa35ca848b262c13d31a46"
+			},
+			"documentTitle": "Dokumentasi_Sprint_3"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-16T06:27:23.965Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-16T06:27:23.965Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-16T06:27:23.965Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6afead3974b636ec60e6e835"
+	},
+	"notebookId": {
+		"$oid": "6ae7c3b758a69f9798c4cc18"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Pendahuluan",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Analisis Kebutuhan",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Perancangan Sistem",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Implementasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Pengujian dan Evaluasi",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "Kesimpulan dan Saran",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6afead3155b7f332df322760"
+			},
+			"documentTitle": "SiberNote_TOC_Test_Document"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-19T08:03:05.793Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-19T08:03:05.793Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-19T08:03:05.793Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0d2d06cd827aafdab71000"
+	},
+	"notebookId": {
+		"$oid": "6b0d2beeda70b26d16eee397"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Data Studi Kasus",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6b0d2bfcda70b26d16eee398"
+			},
+			"documentTitle": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Kriteria dan Bobot",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6b0d2bfcda70b26d16eee398"
+			},
+			"documentTitle": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Hasil Normalisasi Matriks",
+			"pageStart": 3,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6b0d2bfcda70b26d16eee398"
+			},
+			"documentTitle": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Hasil Perangkingan",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6b0d2bfcda70b26d16eee398"
+			},
+			"documentTitle": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Kesimpulan",
+			"pageStart": 4,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6b0d2bfcda70b26d16eee398"
+			},
+			"documentTitle": "Tugas_Metode_WASPAS_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Jawaban Kasus",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6b0d2c44da70b26d16eee39d"
+			},
+			"documentTitle": "Tugas_Metode_Entropy_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Matriks Keputusan",
+			"pageStart": 2,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6b0d2c44da70b26d16eee39d"
+			},
+			"documentTitle": "Tugas_Metode_Entropy_Sabbicarel_Edward_Piris"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Perhitungan Entropy",
+			"pageStart": 3,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6b0d2c44da70b26d16eee39d"
+			},
+			"documentTitle": "Tugas_Metode_Entropy_Sabbicarel_Edward_Piris"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-30T08:00:06.545Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-30T08:00:06.545Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T08:00:06.545Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0d3b19cd827aafdab7108a"
+	},
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"__v": 0,
+	"chapters": [
+		{
+			"chapterNumber": 1,
+			"title": "Teks fiktif",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5bd4743df862d93cb2926"
+			},
+			"documentTitle": "ini teks txt"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Cara Menggunakan Contoh Ini",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5bd6343df862d93cb2928"
+			},
+			"documentTitle": "Contoh_TuRi2"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Prioritas Requirement",
+			"pageStart": 2,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6ad5bd6343df862d93cb2928"
+			},
+			"documentTitle": "Contoh_TuRi2"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Deskripsi dan Tujuan TuRi 2",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5bfd2c4b5eace4cb05894"
+			},
+			"documentTitle": "Tugas_TuRi2"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Format Tugas dan Validasi Requirement",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5bfd2c4b5eace4cb05894"
+			},
+			"documentTitle": "Tugas_TuRi2"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Abstract",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Research Questions",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Methodology",
+			"pageStart": 2,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Results",
+			"pageStart": 5,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Conclusion",
+			"pageStart": 7,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 6,
+			"title": "References",
+			"pageStart": 7,
+			"pageEnd": 8,
+			"documentId": {
+				"$oid": "6ad5c14e0bcf362e56bc0416"
+			},
+			"documentTitle": "diabetes_risk_comparative_study_citations_fixed"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Implementasi Failure Detector dengan Heartbeat",
+			"pageStart": 1,
+			"pageEnd": 1,
+			"documentId": {
+				"$oid": "6ad5c51d18ba36554839c18d"
+			},
+			"documentTitle": "Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Analisis PBFT (Practical Byzantine Fault Tolerance)",
+			"pageStart": 2,
+			"pageEnd": 3,
+			"documentId": {
+				"$oid": "6ad5c51d18ba36554839c18d"
+			},
+			"documentTitle": "Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Desain Checkpointing Strategy",
+			"pageStart": 3,
+			"pageEnd": 4,
+			"documentId": {
+				"$oid": "6ad5c51d18ba36554839c18d"
+			},
+			"documentTitle": "Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Ringkasan",
+			"pageStart": 5,
+			"pageEnd": 5,
+			"documentId": {
+				"$oid": "6ad5c51d18ba36554839c18d"
+			},
+			"documentTitle": "Turi_Sistem_Terdistribusi_MuhammadRaffi_2488010046"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Pengantar Prioritas, Acceptance Criteria, Validasi, dan Traceability",
+			"pageStart": 1,
+			"pageEnd": 2,
+			"documentId": {
+				"$oid": "6ad5c632ffcde039ac986e21"
+			},
+			"documentTitle": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Prioritization",
+			"pageStart": 3,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6ad5c632ffcde039ac986e21"
+			},
+			"documentTitle": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Acceptance Criteria",
+			"pageStart": 7,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6ad5c632ffcde039ac986e21"
+			},
+			"documentTitle": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Validasi dan Traceability",
+			"pageStart": 10,
+			"pageEnd": 15,
+			"documentId": {
+				"$oid": "6ad5c632ffcde039ac986e21"
+			},
+			"documentTitle": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan"
+		},
+		{
+			"chapterNumber": 5,
+			"title": "Workshop dan Penutup",
+			"pageStart": 16,
+			"pageEnd": 20,
+			"documentId": {
+				"$oid": "6ad5c632ffcde039ac986e21"
+			},
+			"documentTitle": "P6-Validasi,_Prioritas,_dan_Traceability_Kebutuhan"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Tuple in Python",
+			"pageStart": 1,
+			"pageEnd": 9,
+			"documentId": {
+				"$oid": "6ad5c6a8f92aaa5498450181"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Dictionaries in Python",
+			"pageStart": 10,
+			"pageEnd": 19,
+			"documentId": {
+				"$oid": "6ad5c6a8f92aaa5498450181"
+			},
+			"documentTitle": "Algo_II_Pertemuan_13_compressed"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Exploratory Data Analysis Dataset Diamonds",
+			"pageStart": 1,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6ad6b58ef0b8b6a2c3fb124e"
+			},
+			"documentTitle": "EDA_Diamonds"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Exploratory Data Analysis Dataset Diamonds",
+			"pageStart": 1,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6afffc2ed04597142cb1195a"
+			},
+			"documentTitle": "EDA_Diamonds (1)"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Identitas dan Deskripsi Dataset",
+			"pageStart": 1,
+			"pageEnd": 5,
+			"documentId": {
+				"$oid": "6afffc69d04597142cb11962"
+			},
+			"documentTitle": "00_proposal"
+		},
+		{
+			"chapterNumber": 2,
+			"title": "Pembagian Varian Eksperimen",
+			"pageStart": 6,
+			"pageEnd": 6,
+			"documentId": {
+				"$oid": "6afffc69d04597142cb11962"
+			},
+			"documentTitle": "00_proposal"
+		},
+		{
+			"chapterNumber": 3,
+			"title": "Temuan Awal dan Rencana Praproses",
+			"pageStart": 7,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6afffc69d04597142cb11962"
+			},
+			"documentTitle": "00_proposal"
+		},
+		{
+			"chapterNumber": 4,
+			"title": "Persetujuan",
+			"pageStart": 8,
+			"pageEnd": 8,
+			"documentId": {
+				"$oid": "6afffc69d04597142cb11962"
+			},
+			"documentTitle": "00_proposal"
+		},
+		{
+			"chapterNumber": 1,
+			"title": "Exploratory Data Analysis Dataset Diamonds",
+			"pageStart": 1,
+			"pageEnd": 7,
+			"documentId": {
+				"$oid": "6b000095eb78671e444ce26f"
+			},
+			"documentTitle": "EDA_Diamonds (2)"
+		}
+	],
+	"createdAt": {
+		"$date": "2026-11-30T09:00:09.569Z"
+	},
+	"generatedAt": {
+		"$date": "2026-11-30T09:00:09.569Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T09:00:09.569Z"
+	}
+}]
+

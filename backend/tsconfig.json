@@ -37,6 +37,7 @@
   },
   "exclude": [
     "scripts",
+    "migrasi",
     "dist",
     "tests"
   ]

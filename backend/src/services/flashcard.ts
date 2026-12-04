@@ -23,8 +23,15 @@ export interface ParsedCard {
 }
 
 
+// ── Opsi 1: Google Gemini (default) ──────────────────────────────────────────
 const genAI = new GoogleGenerativeAI(envVariable.GEMINI_MODEL_Flashcard)
 const model = genAI.getGenerativeModel({ model: FLASHCARD_MODEL_NAME })
+const FLASHCARD_PROVIDER = "google-gemini"
+
+// ── Opsi 2: AIport (alternatif kalau Gemini limit/down) ──────────────────────
+const AIPORT_FLASHCARD_BASE_URL = "https://aiport.id/v1"
+const AIPORT_FLASHCARD_MODEL_NAME = "deepseek-v4-flash"
+const AIPORT_FLASHCARD_PROVIDER = "aiport"
 
 const MAX_TOTAL_CHUNKS = 80
 
@@ -257,6 +264,87 @@ const generateWithRetry = async (prompt: string, attempt = 0): Promise<string> =
     }
 }
 
+/**
+ * Generate flashcard via AIport (OpenAI-compatible endpoint).
+ *
+ * Gunakan ini jika Gemini sedang limit/down.
+ * Untuk switch: di bagian bawah file, comment `generateFlashcardContent = generateWithRetry`
+ * dan uncomment `generateFlashcardContent = generateFlashcardContentViaAIport`.
+ */
+const generateFlashcardContentViaAIport = async (prompt: string): Promise<string> => {
+    const startedAt = Date.now()
+    flashcardServiceLogger.info(
+        {
+            event: "ai.generation.started",
+            provider: AIPORT_FLASHCARD_PROVIDER,
+            model: AIPORT_FLASHCARD_MODEL_NAME,
+            operation: "flashcard",
+        },
+        "LLM flashcard generation started",
+    )
+
+    const res = await fetch(`${AIPORT_FLASHCARD_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${envVariable.AIPORT_API_KEY}`,
+        },
+        body: JSON.stringify({
+            model: AIPORT_FLASHCARD_MODEL_NAME,
+            messages: [{ role: "user", content: prompt }],
+            response_format: { type: "json_object" },
+        }),
+    })
+
+    if (!res.ok) {
+        const errBody = await res.text()
+        const aiportErr = new Error(`AIport flashcard error ${res.status}: ${errBody}`)
+        const safeErr = extractSafeError(aiportErr)
+        flashcardServiceLogger.error(
+            {
+                event: "ai.generation.failed",
+                provider: AIPORT_FLASHCARD_PROVIDER,
+                model: AIPORT_FLASHCARD_MODEL_NAME,
+                operation: "flashcard",
+                durationMs: Date.now() - startedAt,
+                errorCategory: safeErr.errorCategory,
+                ...(safeErr.providerStatus !== undefined ? { providerStatus: safeErr.providerStatus } : {}),
+                err: aiportErr,
+            },
+            "LLM flashcard generation failed",
+        )
+        throw aiportErr
+    }
+
+    const data = await res.json() as {
+        choices: { message: { content: string } }[]
+        usage?: object
+    }
+
+    const text = data.choices[0]?.message?.content ?? ""
+    flashcardServiceLogger.info(
+        {
+            event: "ai.generation.completed",
+            provider: AIPORT_FLASHCARD_PROVIDER,
+            model: AIPORT_FLASHCARD_MODEL_NAME,
+            operation: "flashcard",
+            durationMs: Date.now() - startedAt,
+            ...(data.usage ? { tokenUsage: data.usage } : {}),
+        },
+        "LLM flashcard generation completed",
+    )
+    return text
+}
+
+// ─── SWITCH PROVIDER FLASHCARD DI SINI ───────────────────────────────────────
+// Aktifkan salah satu. Comment yang tidak dipakai.
+//
+// Opsi 1 — Google Gemini (default):
+// const generateFlashcardContent = generateWithRetry
+//
+// Opsi 2 — AIport (alternatif kalau Gemini limit/down):
+const generateFlashcardContent = generateFlashcardContentViaAIport
+
 // ─── main export ──────────────────────────────────────────────────────────────
 
 /**
@@ -273,7 +361,7 @@ export const generateFlashcards = async (
     const chunksByDoc = await fetchChunksSampled(docs)
     const prompt = buildFlashcardPrompt(docs, chunksByDoc, count)
 
-    let raw = await generateWithRetry(prompt)
+    let raw = await generateFlashcardContent(prompt)
     try {
         return parseAndValidate(raw, docs, count)
     } catch (firstErr) {
@@ -287,6 +375,6 @@ export const generateFlashcards = async (
         )
     }
 
-    raw = await generateWithRetry(prompt)
+    raw = await generateFlashcardContent(prompt)
     return parseAndValidate(raw, docs, count)
 }

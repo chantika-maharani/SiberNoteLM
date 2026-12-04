@@ -85,12 +85,109 @@ services:
       DOZZLE_LEVEL: info
       DOZZLE_AUTH_PROVIDER: simple
     volumes:
-      # Read-only access ke Docker socket untuk membaca log container
       - /var/run/docker.sock:/var/run/docker.sock:ro
-      # Konfigurasi autentikasi
       - ./dozzle/users.yml:/data/users.yml:ro
     networks:
       - sibernote-net
+    deploy:
+      resources:
+        limits:
+          cpus: "0.2"
+          memory: 64M
+
+  # ── Loki (log storage) ────────────────────────────────────────────────────
+  loki:
+    image: grafana/loki:3.0.0
+    container_name: sibernote-loki
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3100"   # hanya expose ke localhost, tidak ke publik
+    command: -config.file=/etc/loki/config.yml
+    volumes:
+      - ./loki/config.yml:/etc/loki/config.yml:ro
+      - loki_data:/loki
+    networks:
+      - sibernote-net
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
+        reservations:
+          cpus: "0.1"
+          memory: 128M
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3100/ready"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # ── Promtail (scrape log container → Loki) ────────────────────────────────
+  promtail:
+    image: grafana/promtail:3.0.0
+    container_name: sibernote-promtail
+    restart: unless-stopped
+    command: -config.file=/etc/promtail/config.yml
+    volumes:
+      - ./promtail/config.yml:/etc/promtail/config.yml:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - promtail_positions:/tmp
+    networks:
+      - sibernote-net
+    depends_on:
+      loki:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.2"
+          memory: 128M
+        reservations:
+          cpus: "0.05"
+          memory: 64M
+
+  # ── Grafana (dashboard) ───────────────────────────────────────────────────
+  grafana:
+    image: grafana/grafana:11.0.0
+    container_name: sibernote-grafana
+    restart: unless-stopped
+    ports:
+      - "3004:3000"
+    environment:
+      # Credentials default — ganti setelah login pertama kali
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      # Matikan telemetry
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      # Timezone Jakarta
+      GF_DEFAULT_APP_MODE: production
+      TZ: Asia/Jakarta
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    networks:
+      - sibernote-net
+    depends_on:
+      loki:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
+        reservations:
+          cpus: "0.1"
+          memory: 128M
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
 
 
 networks:
@@ -101,10 +198,14 @@ volumes:
   sibernote_uploads:
     driver: local
     driver_opts:
-      # Bind volume ke path absolut di VPS
-      # Contoh: /var/www/sibernote/uploads
       type: none
       o: bind
       device: ${UPLOADS_DIR:-/var/www/sibernote/uploads}
   sibernote_logs:
+    driver: local
+  loki_data:
+    driver: local
+  promtail_positions:
+    driver: local
+  grafana_data:
     driver: local

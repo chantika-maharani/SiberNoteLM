@@ -3,7 +3,7 @@ import { Avatar } from "./dashboard";
 import { ErrorSummary, LogoIcon } from "./primitives";
 import { mapFieldErrors } from "../../utils/apiErrors";
 
-export function AppHeader({ onLogout, onBrandClick, onEditProfile, profile, actions }) {
+export function AppHeader({ onLogout, onBrandClick, onEditProfile, profile, actions, showProfileMenu = true }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const brand = (
@@ -32,45 +32,47 @@ export function AppHeader({ onLogout, onBrandClick, onEditProfile, profile, acti
 
       <div className="topbar-right">
         {actions}
-        <div className="menu-wrap">
-          <button
-            type="button"
-            className="avatar"
-            aria-label="Menu profil"
-            aria-haspopup="menu"
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((v) => !v)}
-          >
-            <Avatar src={profile?.avatarUrl} size={32} />
-          </button>
-          {menuOpen && (
-            <>
-              <div className="menu-backdrop" onClick={() => setMenuOpen(false)} />
-              <div className="dropdown-menu dropdown-menu--right" role="menu">
-                {/* {profile && (
-                  <div className="dropdown-account">
-                    <span className="dropdown-account-name">{profile.username}</span>
-                    <span className="dropdown-account-email">{profile.email}</span>
-                  </div>
-                )} */}
-                <button
-                  type="button"
-                  role="menuitem"
-                  onClick={() => { setMenuOpen(false); onEditProfile(); }}
-                >
-                  Edit Profil
-                </button>
-                <button
-                  type="button"
-                  role="menuitem"
-                  onClick={() => { setMenuOpen(false); onLogout(); }}
-                >
-                  Logout
-                </button>
-              </div>
-            </>
-          )}
-        </div>
+        {showProfileMenu && (
+          <div className="menu-wrap">
+            <button
+              type="button"
+              className="avatar"
+              aria-label="Menu profil"
+              aria-haspopup="menu"
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              <Avatar src={profile?.avatarUrl} size={32} />
+            </button>
+            {menuOpen && (
+              <>
+                <div className="menu-backdrop" onClick={() => setMenuOpen()} />
+                <div className="dropdown-menu dropdown-menu--right" role="menu">
+                  {/* {profile && (
+                    <div className="dropdown-account">
+                      <span className="dropdown-account-name">{profile.username}</span>
+                      <span className="dropdown-account-email">{profile.email}</span>
+                    </div>
+                  )} */}
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => { setMenuOpen(false); onEditProfile(); }}
+                  >
+                    Edit Profil
+                  </button>
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => { setMenuOpen(false); onLogout(); }}
+                  >
+                    Logout
+                  </button>
+                </div>
+              </>
+            )}
+          </div>
+        )}
       </div>
     </header>
   );
