@@ -1921,7 +1921,7 @@ chat-menu-btn:hover {
 .profile-avatar-img {
   width: 80px;
   height: 80px;
-  display: grid;
+  display: grid !important;
   place-items: center;
   overflow: hidden;
   border-radius: 50%;
