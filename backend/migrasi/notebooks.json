@@ -1,0 +1,2628 @@
+[{
+	"_id": {
+		"$oid": "6abdff8fe68c2e09f153513b"
+	},
+	"userId": {
+		"$oid": "6abdff74e68c2e09f1535139"
+	},
+	"title": "test1",
+	"description": "test1",
+	"createdAt": {
+		"$date": "2026-10-01T06:37:03.295Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-01T06:37:03.295Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6abf5545fe72e6930afccacb"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "test1",
+	"description": "test1",
+	"createdAt": {
+		"$date": "2026-10-02T06:55:01.417Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-09T01:21:47.075Z"
+	},
+	"__v": 0,
+	"isPinned": true
+},
+{
+	"_id": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "test2",
+	"description": "test1",
+	"createdAt": {
+		"$date": "2026-10-05T16:38:22.057Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T03:47:31.718Z"
+	},
+	"__v": 0,
+	"isPinned": false
+},
+{
+	"_id": {
+		"$oid": "6ac5f141465bfebe292020d5"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "jdbckbsuicbeiubcuibseiucbsuiebcccsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+	"description": "lagi coba",
+	"createdAt": {
+		"$date": "2026-10-07T07:14:09.909Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T05:38:26.484Z"
+	},
+	"__v": 0,
+	"isPinned": false
+},
+{
+	"_id": {
+		"$oid": "6ac752d48d164dbd72f3c021"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "test2 coba coba",
+	"description": "test1",
+	"createdAt": {
+		"$date": "2026-10-08T08:22:44.095Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T03:21:28.968Z"
+	},
+	"__v": 0,
+	"isPinned": false
+},
+{
+	"_id": {
+		"$oid": "6ac83fa06b7627b5bcf3ef4b"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "test3 coba coba",
+	"description": "test1",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-09T01:13:04.917Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-09T01:14:57.178Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad1dcc8a8a5ae8f621bf49d"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "kamal",
+	"description": "kamal",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-16T08:14:00.042Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T02:38:10.629Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad429700a92f0d93907800b"
+	},
+	"userId": {
+		"$oid": "6ad429350a92f0d939078008"
+	},
+	"title": "smt5waras",
+	"description": "smt5waras",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-18T02:05:36.511Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T02:05:36.511Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"userId": {
+		"$oid": "6ad429350a92f0d939078008"
+	},
+	"title": "MasihDPikirin Notulen Rapat asikkk",
+	"description": "MasihDPikirin Notulen Rapat",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-18T02:06:32.388Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T15:51:54.761Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad57e7e0a92f0d939078017"
+	},
+	"userId": {
+		"$oid": "6abf59846154bf9834ca8742"
+	},
+	"title": "hebat",
+	"description": "hebat",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-19T02:20:46.293Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T02:20:46.293Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad59646a2ed8bae30299373"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "kua",
+	"description": "aku",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-19T04:02:14.894Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:45:35.194Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5964ca2ed8bae30299374"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "zaza",
+	"description": "zaza",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-19T04:02:20.863Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-27T00:54:16.234Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad59711a2ed8bae30299375"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "coba",
+	"description": "coba",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-19T04:05:37.841Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T16:18:55.67Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad59a2da2ed8bae3029937a"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "jobajoba",
+	"description": "joba",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-19T04:18:53.867Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T04:56:12.558Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "bismilah lulus",
+	"description": "hsud",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-19T05:06:14.457Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T08:51:12.129Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "Coba 2",
+	"description": "coba",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-19T06:48:30.383Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:34:36.992Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6adef7a5b707ce5f71aa7a68"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "Hebat Mantap",
+	"description": "Hebat Mantap",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-26T06:48:05.709Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T22:57:13.34Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4383c82dc4a0fa5da0dba"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "ndakjn",
+	"description": "ndakjn",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:00.422Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:00.422Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4384182dc4a0fa5da0dbb"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "adkncan\\",
+	"description": "adkncan\\",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:05.696Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:05.696Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4384882dc4a0fa5da0dbc"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "adnkcakncd",
+	"description": "adnkcakncd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:12.057Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:12.057Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4385382dc4a0fa5da0dbd"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "dvk aknvav",
+	"description": "dvk aknvav",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:23.19Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:23.19Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4385782dc4a0fa5da0dbe"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "nadlnvlav",
+	"description": "nadlnvlav",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:27.53Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:27.53Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4385e82dc4a0fa5da0dbf"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "mladmlmav",
+	"description": "mladmlmav",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:25:34.136Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:25:34.136Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae438d882dc4a0fa5da0dc0"
+	},
+	"userId": {
+		"$oid": "6abe18e2a2a9500936b83197"
+	},
+	"title": "m dnksnvksnvjksv",
+	"description": "m dnksnvksnvjksv",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T06:27:36.473Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T06:27:36.473Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae449a4ddbb2d6abf72e158"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "scsxsd",
+	"description": "scsxsd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:39:16.193Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:39:16.193Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae449aaddbb2d6abf72e159"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "sknconcoss",
+	"description": "sknconcoss",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:39:22.927Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:39:22.927Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae449b3ddbb2d6abf72e15a"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "sdnebisbch",
+	"description": "sdnebisbch",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:39:31.511Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:39:31.511Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae449c4ddbb2d6abf72e15b"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "xnckzdnlnd",
+	"description": "xnckzdnlnd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:39:48.267Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:39:48.267Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bc896414f49fa5094ed"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "kngkdtn",
+	"description": "kngkdtn",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:24.482Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:48:24.482Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bcd96414f49fa5094ee"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "dfnjkes",
+	"description": "dfnjkes",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:29.475Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:48:29.475Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bd796414f49fa5094ef"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "efnjsfksbrjfk",
+	"description": "efnjsfksbrjfk",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:39.919Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:13:36.336Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bdb96414f49fa5094f0"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "rgfirhfiro",
+	"description": "rgfirhfiro",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:43.737Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:48:43.737Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bdf96414f49fa5094f1"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "rbfjrbfirf",
+	"description": "rbfjrbfirf",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:47.61Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T10:24:08.905Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44be396414f49fa5094f2"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "jrbfjbksbkfrbkjsf",
+	"description": "jrbfjbksbkfrbkjsf",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:51.41Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T10:44:24.244Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44be796414f49fa5094f3"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "rafi",
+	"description": "rafi",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:48:55.337Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:49:02.734Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bf796414f49fa5094f4"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "rafiii",
+	"description": "rafiii",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:49:11.739Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T09:30:38.47Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44bfd96414f49fa5094f5"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "warapi",
+	"description": "warapi",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:49:17.116Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T16:24:48.454Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44c0196414f49fa5094f6"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "wak rapi",
+	"description": "wak rapi",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:49:21.725Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:49:21.725Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae44c0696414f49fa5094f7"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "prahan",
+	"description": "prahan",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T07:49:26.46Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T07:49:26.46Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae457be9bbdbd3d6fdf1b97"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "aaaaaaaaaaaa",
+	"description": "aaaaaaaaaaaa",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T08:39:26.892Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T16:10:31.268Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae489ae561c70652cb671a4"
+	},
+	"userId": {
+		"$oid": "6ae48942561c70652cb671a1"
+	},
+	"title": "pengembangan personal",
+	"description": "Fisika dasar",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T12:12:30.594Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T12:15:39.306Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae4a51696414f49fa5094fd"
+	},
+	"userId": {
+		"$oid": "6ae4a4f396414f49fa5094fa"
+	},
+	"title": "anvisdat",
+	"description": "anvisdat",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-30T14:09:26.624Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T14:09:26.624Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"userId": {
+		"$oid": "6ae5449fc640a051d62c461e"
+	},
+	"title": "Manajemen proyek",
+	"description": "Manajemen proyek",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T01:34:16.676Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-05T14:05:12.604Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae59e6558a69f9798c4cb53"
+	},
+	"userId": {
+		"$oid": "6ae59da658a69f9798c4cb4f"
+	},
+	"title": "Food and Beverage",
+	"description": "Food and Beverage",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-31T07:53:09.89Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T07:56:09.711Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae59e8d58a69f9798c4cb54"
+	},
+	"userId": {
+		"$oid": "6ae59da658a69f9798c4cb4f"
+	},
+	"title": "English for Tourism",
+	"description": "English for Tourism",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T07:53:49.098Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T07:53:49.098Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5ae7e58a69f9798c4cb6d"
+	},
+	"userId": {
+		"$oid": "6ae5449fc640a051d62c461e"
+	},
+	"title": "Teruslah melangkah, meski perlahan. Setiap usaha kecil hari ini adalah bagian dari kesuksesan besok.",
+	"description": "Teruslah melangkah, meski perlahan. Setiap usaha kecil hari ini adalah bagian dari kesuksesan besok.",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T09:01:50.748Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T09:01:50.748Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c11158a69f9798c4cb73"
+	},
+	"userId": {
+		"$oid": "6ae5c0a958a69f9798c4cb70"
+	},
+	"title": "ekonomi makro",
+	"description": "ekonomi makro",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T10:21:05.932Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:21:05.932Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c14958a69f9798c4cb75"
+	},
+	"userId": {
+		"$oid": "6ae5c0a958a69f9798c4cb70"
+	},
+	"title": "pancasila",
+	"description": "matematika ekonomi",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-31T10:22:01.965Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:23:50.815Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c3a558a69f9798c4cb94"
+	},
+	"userId": {
+		"$oid": "6ae5c36258a69f9798c4cb91"
+	},
+	"title": "rumah indah",
+	"description": "rumah indah",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-10-31T10:32:05.68Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T01:08:59.402Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c3d458a69f9798c4cb96"
+	},
+	"userId": {
+		"$oid": "6ae5c36258a69f9798c4cb91"
+	},
+	"title": "kio",
+	"description": "febi",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T10:32:52.513Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T01:09:04.42Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5e18bd46762f251103dca"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "ini catatan indri racik rasa josjis 2026 di wizzmie ahdjhsdgjhgjhsfgjhgfuwefjufehe",
+	"description": "ini catatan indri racik rasa josjis 2026 di wizzmie ahdjhsdgjhgjhsfgjhgfuwefjufehe",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T12:39:39.773Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:51:16.721Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5e31b58a69f9798c4cbaf"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "awikewok",
+	"description": "awikewok",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-10-31T12:46:19.26Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:48:49.103Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6a1c158a69f9798c4cbc1"
+	},
+	"userId": {
+		"$oid": "6ae6a03158a69f9798c4cbbe"
+	},
+	"title": "buat",
+	"description": "buat",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T02:19:45.521Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T02:19:45.521Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbee1fd6b13574b13210"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "d",
+	"description": "d",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:26.217Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:49:11.762Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbf01fd6b13574b13211"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "d",
+	"description": "d",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:28.866Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T04:11:28.866Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbf31fd6b13574b13212"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "as",
+	"description": "as",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:31.711Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T04:11:31.711Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbf61fd6b13574b13213"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "ass",
+	"description": "ass",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:34.449Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T04:11:34.449Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbf91fd6b13574b13214"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "as",
+	"description": "as",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:37.117Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T04:11:37.117Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6bbfe1fd6b13574b13215"
+	},
+	"userId": {
+		"$oid": "6ae5e0bbd46762f251103dc7"
+	},
+	"title": "cvbnm,.",
+	"description": "cvbnm,.",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T04:11:42.825Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T04:11:42.825Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae701b758a69f9798c4cbea"
+	},
+	"userId": {
+		"$oid": "6ae5449fc640a051d62c461e"
+	},
+	"title": "Percobaan",
+	"description": "Percobaan",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T09:09:11.894Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-05T14:05:08.56Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae70ce458a69f9798c4cbf2"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "cekkk",
+	"description": "cekkk",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T09:56:52.069Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:56:52.069Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae70cf458a69f9798c4cbf3"
+	},
+	"userId": {
+		"$oid": "6ac35df7cf324932592457e4"
+	},
+	"title": "uwifuiwebfuiewf",
+	"description": "uwifuiwebfuiewf",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T09:57:08.43Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:57:08.43Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7610c58a69f9798c4cbf9"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "fgy",
+	"description": "fgy",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:55:56.817Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:55:56.817Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7610f58a69f9798c4cbfa"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "as",
+	"description": "as",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:55:59.349Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:55:59.349Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7611258a69f9798c4cbfb"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "s",
+	"description": "s",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:56:02.858Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:56:02.858Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae761269602405cf77cb90f"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "vbjk",
+	"description": "vbjk",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:56:22.802Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:56:22.802Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7612a9602405cf77cb910"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "vhjiop",
+	"description": "vhjiop",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:56:26.71Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:56:26.71Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7612f9602405cf77cb911"
+	},
+	"userId": {
+		"$oid": "6ae760ff58a69f9798c4cbf6"
+	},
+	"title": "vbjk",
+	"description": "vbjk",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T15:56:31.091Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T15:56:31.091Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "CATATAN MATA KULIAH BARU",
+	"description": "CATATAN MATA KULIAH BARU",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-01T16:11:13.68Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T19:02:13.105Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7c3ac58a69f9798c4cc16"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "bjetbtkebeb",
+	"description": "bjetbtkebeb",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T22:56:44.16Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T22:56:44.16Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7c3b458a69f9798c4cc17"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "btektbnketb",
+	"description": "btektbnketb",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T22:56:52.097Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T22:56:52.097Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7c3b758a69f9798c4cc18"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "bjnnkenbkeb",
+	"description": "bjnnkenbkeb",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T22:56:55.649Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T22:56:55.649Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7c3bb58a69f9798c4cc19"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "bjkebkneb",
+	"description": "bjkebkneb",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-01T22:56:59.804Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T22:56:59.804Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae7c3c058a69f9798c4cc1a"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "nbkenbe",
+	"description": "nbkenbe",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-01T22:57:04.731Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T07:40:40.624Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae820809048aa266c5f4ce7"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "cfy",
+	"description": "cfy",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T05:32:48.447Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T05:32:48.447Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae855f5c95eba75a153afd5"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "Manajemen Lalu Lintas",
+	"description": "Manajemen Lalu Lintas",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:20:53.308Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:20:53.308Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae85624c95eba75a153afd6"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "Rekayasa Lalu Lintas",
+	"description": "Rekayasa Lalu Lintas",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:21:40.939Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:21:40.939Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae85637c95eba75a153afd7"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "Beton",
+	"description": "Beton",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:21:59.545Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:21:59.545Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858aec95eba75a153afea"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "asjhd",
+	"description": "asjhd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:32:30.499Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:32:30.499Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858b5c95eba75a153afeb"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "shdhks",
+	"description": "shdhks",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:32:37.66Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:32:37.66Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858bbc95eba75a153afec"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "sdgjsgjds",
+	"description": "sdgjsgjds",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:32:43.389Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:32:43.389Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858c0c95eba75a153afed"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "sgdjsgakjdg",
+	"description": "sgdjsgakjdg",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:32:48.349Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:32:48.349Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858c6c95eba75a153afee"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "sdbjsakjdbskjd",
+	"description": "sdbjsakjdbskjd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:32:54.297Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:32:54.297Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858d2c95eba75a153afef"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "ggdkjwSBJ",
+	"description": "ggdkjwSBJ",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:33:06.486Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:34:50.98Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae858dcc95eba75a153aff1"
+	},
+	"userId": {
+		"$oid": "6ae854c0c95eba75a153afd1"
+	},
+	"title": "Gondrong",
+	"description": "zjkcbjkbckje",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:33:16.176Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:34:42.034Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae85965c95eba75a153aff2"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "mangan",
+	"description": "mangan",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T09:35:33.732Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:35:33.732Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8a49d837168d793d4cea0"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "sdsds",
+	"description": "sdsds",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T14:56:29.138Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T14:56:29.138Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8a4a0837168d793d4cea1"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "sdsdsd",
+	"description": "sdsdsd",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T14:56:32.474Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T14:56:32.474Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8de25c95eba75a153aff3"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "Basis Data",
+	"description": "Basis Data",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-02T19:01:57.945Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T19:02:02.893Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8de46c95eba75a153aff4"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "abab",
+	"description": "abab",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T19:02:30.538Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T19:02:30.538Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8de50c95eba75a153aff5"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "zzzz",
+	"description": "zzzz",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-02T19:02:40.164Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T19:02:40.164Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8e051c95eba75a153affc"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "basis data 2",
+	"description": "basis data 2",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-02T19:11:13.116Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T19:11:17.934Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae954e0c95eba75a153b01a"
+	},
+	"userId": {
+		"$oid": "6ae95075c95eba75a153b014"
+	},
+	"title": "wow",
+	"description": "wow",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T03:28:32.346Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T03:28:32.346Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae955d5c95eba75a153b01b"
+	},
+	"userId": {
+		"$oid": "6ae95233c95eba75a153b017"
+	},
+	"title": "woy",
+	"description": "woy",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T03:32:37.678Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T03:32:37.678Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae97762c95eba75a153b031"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "v",
+	"description": "v",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T05:55:46.665Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T05:55:46.665Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae97766c95eba75a153b032"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "c",
+	"description": "c",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T05:55:50.606Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T05:55:50.606Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae97769c95eba75a153b033"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "e",
+	"description": "e",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T05:55:53.816Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T05:55:53.816Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae97790c95eba75a153b035"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "k",
+	"description": "k",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T05:56:32.56Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T06:57:38.244Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae97c05c95eba75a153b037"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "l",
+	"description": "l",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T06:15:33.725Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T06:15:33.725Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae98b4dc95eba75a153b038"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "a",
+	"description": "a",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T07:20:45.576Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T07:20:45.576Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae98b53c95eba75a153b039"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "b",
+	"description": "b",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T07:20:51.657Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T07:20:51.657Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae98b58c95eba75a153b03a"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "c",
+	"description": "c",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T07:20:56.181Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T07:20:56.181Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae98b5cc95eba75a153b03b"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "1",
+	"description": "1",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T07:21:00.825Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T07:21:00.825Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae98b64c95eba75a153b03d"
+	},
+	"userId": {
+		"$oid": "6ae97725c95eba75a153b027"
+	},
+	"title": "2",
+	"description": "2",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T07:21:08.714Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T07:21:08.714Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9a142a4ac40c6bfc72869"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "catatan baru",
+	"description": "catatan baru",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T08:54:26.835Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T08:54:26.835Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9d353c95eba75a153b06a"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "abig",
+	"description": "abig",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T12:28:03.561Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T12:28:20.622Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9d65fc95eba75a153b06e"
+	},
+	"userId": {
+		"$oid": "6ae9d629c95eba75a153b06b"
+	},
+	"title": "Siber",
+	"description": "Siber",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T12:41:03.014Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T23:19:27.138Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9db30c95eba75a153b09f"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "anvisdat",
+	"description": "anvisdat",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:01:36.672Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:01:36.672Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9db35c95eba75a153b0a0"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "pemob",
+	"description": "pemob",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:01:41.661Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:01:41.661Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9db3bc95eba75a153b0a1"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "sister",
+	"description": "sister",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T13:01:47.179Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:04:04.321Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9db52c95eba75a153b0a2"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "crypto",
+	"description": "crypto",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:02:10.53Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:02:10.53Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9db5bc95eba75a153b0a3"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "mp",
+	"description": "mp",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:02:19.945Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:04:00.335Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9dba4c95eba75a153b0a7"
+	},
+	"userId": {
+		"$oid": "6ae9db8ac95eba75a153b0a4"
+	},
+	"title": "A",
+	"description": "A",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:03:32.978Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:03:32.978Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e0c6c95eba75a153b0be"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "machine learning",
+	"description": "pembelajaran mesin",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:25:26.847Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:29:50.459Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e120c95eba75a153b0bf"
+	},
+	"userId": {
+		"$oid": "6ae95233c95eba75a153b017"
+	},
+	"title": "anu",
+	"description": "anu",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:26:56.421Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:26:56.421Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2b3c95eba75a153b0c4"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 1",
+	"description": "test 1",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:33:39.349Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:33:39.349Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2b8c95eba75a153b0c5"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 2",
+	"description": "test 2",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:33:44.466Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:33:44.466Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2bcc95eba75a153b0c6"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 3",
+	"description": "test 3",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:33:48.593Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:33:48.593Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2c2c95eba75a153b0c7"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 4",
+	"description": "test 4",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:33:54.787Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:33:54.787Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2c7c95eba75a153b0c8"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 5",
+	"description": "test 5",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:33:59.468Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:33:59.468Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e2ccc95eba75a153b0c9"
+	},
+	"userId": {
+		"$oid": "6ae9d664c95eba75a153b06f"
+	},
+	"title": "test 6",
+	"description": "test 6",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T13:34:04.146Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:34:04.146Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9eb1ec95eba75a153b101"
+	},
+	"userId": {
+		"$oid": "6ae9d860c95eba75a153b095"
+	},
+	"title": "Struktur Data",
+	"description": "Struktur Data",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T14:09:34.729Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:11:08.112Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9eb27c95eba75a153b102"
+	},
+	"userId": {
+		"$oid": "6ae9d860c95eba75a153b095"
+	},
+	"title": "Kecerdasan Buatan1",
+	"description": "Kecerdasan Buatan",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T14:09:43.611Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:50:29.406Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9eb7fc95eba75a153b104"
+	},
+	"userId": {
+		"$oid": "6ae9d860c95eba75a153b095"
+	},
+	"title": "jnion",
+	"description": "jnion",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T14:11:11.968Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:11:30.025Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9eb85c95eba75a153b105"
+	},
+	"userId": {
+		"$oid": "6ae9d860c95eba75a153b095"
+	},
+	"title": "momo",
+	"description": "momo",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T14:11:17.728Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:11:17.728Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9ed07c95eba75a153b107"
+	},
+	"userId": {
+		"$oid": "6ae95233c95eba75a153b017"
+	},
+	"title": "anu",
+	"description": "anu",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T14:17:43.535Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:17:43.535Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9f903c95eba75a153b159"
+	},
+	"userId": {
+		"$oid": "6ae9f660c95eba75a153b13c"
+	},
+	"title": "test 1",
+	"description": "test 1",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-03T15:08:51.055Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T15:08:51.055Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aea6b94c95eba75a153b176"
+	},
+	"userId": {
+		"$oid": "6ae9d629c95eba75a153b06b"
+	},
+	"title": "xixii",
+	"description": "FORYU",
+	"isPinned": true,
+	"createdAt": {
+		"$date": "2026-11-03T23:17:40.304Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T03:26:29.457Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeaef55ed1de3ada065b259"
+	},
+	"userId": {
+		"$oid": "6aeaef15ed1de3ada065b256"
+	},
+	"title": "ekonomi",
+	"description": "ekonomi",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-04T08:39:49.883Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T08:39:49.883Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeaef87ed1de3ada065b25b"
+	},
+	"userId": {
+		"$oid": "6aeaef15ed1de3ada065b256"
+	},
+	"title": "pajak",
+	"description": "pajak",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-04T08:40:39.535Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T08:40:39.535Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeb06f0ed1de3ada065b272"
+	},
+	"userId": {
+		"$oid": "6aeb06aced1de3ada065b26f"
+	},
+	"title": "Notes MetoPen Kuantitatif",
+	"description": "Notes MetoPen Kuantitatif",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-04T10:20:32.562Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T10:20:32.562Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeb071ced1de3ada065b273"
+	},
+	"userId": {
+		"$oid": "6aeb06aced1de3ada065b26f"
+	},
+	"title": "Daily Quotes",
+	"description": "Daily Quotes",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-04T10:21:16.645Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T10:24:42.172Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeb0753ed1de3ada065b274"
+	},
+	"userId": {
+		"$oid": "6aeb06aced1de3ada065b26f"
+	},
+	"title": "Academic Searches/Assistance",
+	"description": "Academic Searches/Assistance",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-04T10:22:11.989Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T10:22:11.989Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aedc28c37f7d32470c6e3c4"
+	},
+	"userId": {
+		"$oid": "6aedc25237f7d32470c6e3c1"
+	},
+	"title": "chantikaohyulcouplegoals",
+	"description": "chantikaohyulcouplegoals",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-06T12:05:32.409Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-06T12:05:32.409Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af14fccf96107d3a71f15c4"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "test tag rujukan",
+	"description": "test tag rujukan",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-09T04:45:00.567Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T04:45:00.567Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af1ffe6355140a4f2489447"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "cek halusinasi AI",
+	"description": "cek halusinasi AI",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-09T17:16:22.984Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-09T17:16:22.984Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af673965f810d9345a032bf"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "test toc",
+	"description": "test toc",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-13T02:19:02.216Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T02:19:02.216Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af6be2c6115ba0bc4edf60b"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "hahahahaha",
+	"description": "hahahahaha",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-13T07:37:16.865Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T07:37:16.865Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af6d0136115ba0bc4edf614"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "pelajari per bab",
+	"description": "pelajari per bab",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-13T08:53:39.571Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T08:53:39.571Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa34a7848b262c13d31a15"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "uji flashcard",
+	"description": "uji flashcard",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-15T22:39:35.19Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:39:35.19Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6afa3785848b262c13d31a6b"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "test",
+	"description": "test",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-15T22:51:49.614Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-15T22:51:49.614Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0d2beeda70b26d16eee397"
+	},
+	"userId": {
+		"$oid": "6b0d227eda70b26d16eee393"
+	},
+	"title": "catatan baru",
+	"description": "catatan baru",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-30T07:55:26.433Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T07:55:26.433Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0d40cada70b26d16eee3b9"
+	},
+	"userId": {
+		"$oid": "6ac365d337c9dce6f9fc258a"
+	},
+	"title": "hmmm",
+	"description": "hmmm",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-11-30T09:24:26.481Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T09:24:26.481Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0e15c1a77c78e2a4da5471"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "tempur",
+	"description": "tempur",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-12-01T00:33:05.358Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T00:33:05.358Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b0e1658a77c78e2a4da5472"
+	},
+	"userId": {
+		"$oid": "6abf66ea0aec91cc29ac281e"
+	},
+	"title": "berangberang",
+	"description": "berangberang",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-12-01T00:35:36.525Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T00:35:36.525Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6b1202085489a22024f44f5e"
+	},
+	"userId": {
+		"$oid": "6b1201dd5489a22024f44f5b"
+	},
+	"title": "bantu belajar uas",
+	"description": "bantu belajar uas",
+	"isPinned": false,
+	"createdAt": {
+		"$date": "2026-12-03T23:58:00.043Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-03T23:58:00.043Z"
+	},
+	"__v": 0
+}]
+

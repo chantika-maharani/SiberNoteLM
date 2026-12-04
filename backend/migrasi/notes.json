@@ -1,0 +1,885 @@
+[{
+	"_id": {
+		"$oid": "6ac71c023f073eeb1c68b47c"
+	},
+	"title": "test 2",
+	"content": "hebat mantapp",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-08T04:28:50.46Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-08T08:06:35.027Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ac7531c8d164dbd72f3c022"
+	},
+	"title": "test 2",
+	"content": "hebat mantapp",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-08T08:23:56.193Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-08T08:24:32.679Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad455d30b9c466f9fbbc7aa"
+	},
+	"title": "test otomatis",
+	"content": "ini test otomatis",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-18T05:14:59.74Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T05:14:59.74Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad4560f0b9c466f9fbbc7ac"
+	},
+	"title": "test otomatis",
+	"content": "ini test otomatis",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-18T05:15:59.478Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T05:15:59.478Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad45ac81301e299427c3a83"
+	},
+	"title": "Judul catatan wajib diisi min 1 karakter",
+	"content": "ini test otomatis",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-18T05:36:08.989Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T05:36:08.989Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad45fd41301e299427c3a88"
+	},
+	"title": "test otomatis judul update",
+	"content": "ini test otomatis",
+	"notebookId": {
+		"$oid": "6ac3d27e7b48b1651456df6c"
+	},
+	"createdAt": {
+		"$date": "2026-10-18T05:57:40.165Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-18T05:57:42.099Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5e6dbb11e6f722458c902"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p>sdnksnkds</p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-19T09:46:03.519Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T09:46:09.356Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5ea4fb11e6f722458c90a"
+	},
+	"title": "cek",
+	"content": "<p>aaa</p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-19T10:00:47.638Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T10:28:17.317Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad5f3daf0b8b6a2c3fb11d3"
+	},
+	"title": "Perbanyak Nganu",
+	"content": "<h1>Inilah</h1><p>Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang Ngokang <b>Ngokang<i>&nbsp;Ngokang</i></b></p>",
+	"notebookId": {
+		"$oid": "6ad5bd3e43df862d93cb2925"
+	},
+	"createdAt": {
+		"$date": "2026-10-19T10:41:30.493Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T06:43:38.071Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ad6242ff0b8b6a2c3fb121e"
+	},
+	"title": "Demo sprint 2",
+	"content": "<p style=\"text-align: left\"></p><h1></h1><h2><ol><li><span><br></span></li><li style=\"text-align: center\"><span>bismillah Aamiin sukses</span></li></ol></h2><p></p>",
+	"notebookId": {
+		"$oid": "6ad429a80a92f0d93907800c"
+	},
+	"createdAt": {
+		"$date": "2026-10-19T14:07:43.547Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-19T14:08:51.932Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6adb083d8424d594f4f7fab6"
+	},
+	"title": "qweefjbbefabvjkdsbvksbvkbsbvsriuvbskfbvskjbvjksbruivbsvbkjfbsvkjsbfjkvsbfjvsbruivbsrbvsjkfbvkjbvfjks",
+	"content": "<p style=\"text-align: center;\"><i>z</i>guguuhuh</p><p style=\"text-align: justify;\">percobaan</p><p style=\"text-align: center;\">bj</p><p style=\"text-align: center;\"><b><br></b></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-23T07:09:49.513Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-27T11:54:51.798Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6adca2e88a4a4536d89637f0"
+	},
+	"title": "jdbckbsuicbeiubcuibseiucbsuiebcccsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad59a2da2ed8bae3029937a"
+	},
+	"createdAt": {
+		"$date": "2026-10-24T12:22:00.697Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-24T12:22:26.025Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6adce4fae77577c194db5e7c"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-24T17:03:54.449Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-24T17:16:17.665Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1c3e434390d6fef368b"
+	},
+	"title": "nk",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:26:43.323Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:26:45.673Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1cbe434390d6fef368c"
+	},
+	"title": "cgh",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:26:51.147Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:26:52.714Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1d0e434390d6fef368d"
+	},
+	"title": "vg",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:26:56.188Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:26:57.868Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1d4e434390d6fef368e"
+	},
+	"title": "Zxcvb",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:00.153Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:02.204Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1d8e434390d6fef368f"
+	},
+	"title": "qwerty",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:04.888Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:07.487Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1e4e434390d6fef3690"
+	},
+	"title": "lkjhgf",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:16.609Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:18.186Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1eae434390d6fef3691"
+	},
+	"title": "lkjhgfd",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:22.256Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:24.299Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1efe434390d6fef3692"
+	},
+	"title": "lkjbv",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:27.093Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:28.793Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae1b1f4e434390d6fef3693"
+	},
+	"title": "xtfh",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-28T08:27:32.697Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-28T08:27:34.118Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae466ad96414f49fa5094f8"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-30T09:43:09.988Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T09:43:09.988Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae46a8f96414f49fa5094f9"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-30T09:59:43.295Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T09:59:43.295Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae54821c640a051d62c462a"
+	},
+	"title": "DOhdDs",
+	"content": "<p>dgSJBjsbOJAa</p>",
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T01:45:05.851Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T01:45:11.386Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5801258a69f9798c4cb46"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T05:43:46.668Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T05:43:46.668Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5841c58a69f9798c4cb48"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T06:01:00.85Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T06:01:00.85Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5905b58a69f9798c4cb4c"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T06:53:15.742Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T06:53:15.742Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5a09058a69f9798c4cb69"
+	},
+	"title": "Manajemen MICE",
+	"content": "<p>Meeting, Intencive, Conference, Exhibitation</p>",
+	"notebookId": {
+		"$oid": "6ae59e6558a69f9798c4cb53"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T08:02:24.691Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T08:03:35.573Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5b15f58a69f9798c4cb6e"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae54598c640a051d62c4622"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T09:14:07.065Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T09:14:07.065Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c23058a69f9798c4cb90"
+	},
+	"title": "pancasila",
+	"content": "<h1>ismatul</h1>",
+	"notebookId": {
+		"$oid": "6ae5c11158a69f9798c4cb73"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T10:25:52.343Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:26:35.614Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5c4a458a69f9798c4cba7"
+	},
+	"title": "huaaa",
+	"content": "<p><b>apa kabarr</b></p>",
+	"notebookId": {
+		"$oid": "6ae5c3a558a69f9798c4cb94"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T10:36:20.925Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T10:37:02.345Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5e1c6d46762f251103dcc"
+	},
+	"title": "indri 1",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae5e18bd46762f251103dca"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T12:40:38.698Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T12:41:25.998Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5e2b958a69f9798c4cbaa"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae5e18bd46762f251103dca"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T12:44:41.908Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T12:44:41.908Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae5fb3f58a69f9798c4cbba"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-10-31T14:29:19.643Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-31T14:29:19.643Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae6a44858a69f9798c4cbc5"
+	},
+	"title": "bbhh bbhbh",
+	"content": "<p>bhhbhhjbhjbhjbygtsedrftftft</p>",
+	"notebookId": {
+		"$oid": "6ae6a1c158a69f9798c4cbc1"
+	},
+	"createdAt": {
+		"$date": "2026-11-01T02:30:32.199Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T02:38:02.154Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae702d858a69f9798c4cbf0"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-11-01T09:14:00.346Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-01T09:14:00.346Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae702d858a69f9798c4cbf1"
+	},
+	"title": "nonoh",
+	"content": "<h1 style=\"text-align: center;\"><b>nonoh pm</b></h1><p><br></p>",
+	"notebookId": {
+		"$oid": "6ad5a546a2ed8bae3029937e"
+	},
+	"createdAt": {
+		"$date": "2026-11-01T09:14:00.568Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T09:16:20.391Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae85715c95eba75a153afe9"
+	},
+	"title": "pemodelan",
+	"content": "<h1><p></p><p></p><p></p><ul><li style=\"text-align: left;\">topik utama&nbsp;</li></ul><p></p><p></p><p></p></h1>",
+	"notebookId": {
+		"$oid": "6ae85637c95eba75a153afd7"
+	},
+	"createdAt": {
+		"$date": "2026-11-02T09:25:41.041Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T09:28:10.599Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8d262f6cede111911e0ef"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"createdAt": {
+		"$date": "2026-11-02T18:11:46.535Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T18:11:46.535Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae8d271f6cede111911e0f0"
+	},
+	"title": "gg",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae764a19602405cf77cb913"
+	},
+	"createdAt": {
+		"$date": "2026-11-02T18:12:01.033Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-02T18:12:04.407Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae957fec95eba75a153b026"
+	},
+	"title": "wowww",
+	"content": "<h1><br></h1>",
+	"notebookId": {
+		"$oid": "6ae955d5c95eba75a153b01b"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T03:41:50.13Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T03:42:01.503Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9e78bc95eba75a153b0f2"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae9db5bc95eba75a153b0a3"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T13:54:19.704Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T13:54:30.773Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9ecf5c95eba75a153b106"
+	},
+	"title": "hai",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae9e120c95eba75a153b0bf"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T14:17:25.279Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T14:17:30.576Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9fed3c95eba75a153b15a"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae9f903c95eba75a153b159"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T15:33:39.863Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T15:33:39.863Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6ae9fee5c95eba75a153b15c"
+	},
+	"title": "Haiiiii",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae9eb27c95eba75a153b102"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T15:33:57.488Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T15:34:40.085Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aea589bc95eba75a153b16f"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae701b758a69f9798c4cbea"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T21:56:43.61Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T21:56:43.61Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aea58e7c95eba75a153b170"
+	},
+	"title": "Catatan Tanpa Judul",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6ae5ae7e58a69f9798c4cb6d"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T21:57:59.92Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T21:57:59.92Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aea66fac95eba75a153b171"
+	},
+	"title": "UTS",
+	"content": "<p>1. Konsep dan Karakteristik Cloud Computing [4]</p><p><br></p><p>Scalability: Kemampuan sistem untuk menambah kapasitas [4].</p><p>Elasticity: Kemampuan sistem untuk menyesuaikan kapasitas secara otomatis [4].</p><p>Reliability: Kemampuan untuk menjaga sistem agar tetap berjalan stabil dan tersedia meskipun terjadi gangguan [4].</p><p>2. Tujuan Replikasi Sumber Daya (Resource Replication) [5]</p><p><br></p><p>High Availability (HA): Memastikan layanan tetap berjalan meskipun terdapat server yang mengalami kegagalan [5].</p><p>Disaster Recovery (DR): Mempercepat proses pemulihan sistem ketika terjadi kerusakan [5].</p><p>Load Balancing: Membagi atau mendistribusikan beban kerja ke beberapa server [5].</p><p>Konsistensi Data: Memastikan seluruh pengguna mengakses data terbaru yang sama [5].</p><p>3. Penerapan Model SaaS (Software as a Service) [3]</p><p><br></p><p>Google Docs: Layanan yang dapat diakses kapan saja, di mana saja, dan mendukung pengerjaan dokumen secara berkelompok/kolaboratif [3].</p><p>Google Drive: Layanan cloud yang berfungsi untuk menyimpan berbagai macam file [3].</p><p><br></p><p><br></p><p><br></p>",
+	"notebookId": {
+		"$oid": "6ae9d65fc95eba75a153b06e"
+	},
+	"createdAt": {
+		"$date": "2026-11-03T22:58:02.597Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-03T22:59:06.555Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6aeb0909ed1de3ada065b27d"
+	},
+	"title": "important notes",
+	"content": "<h3 style=\"text-align: justify;\"><b><i><u>High Availability</u></i></b> (Load Balancing &amp; Failover): Load balancing distributes user requests across multiple servers to balance the workload, while failover redirects service to a backup server if the primary system fails [1].</h3>",
+	"notebookId": {
+		"$oid": "6aeb0753ed1de3ada065b274"
+	},
+	"createdAt": {
+		"$date": "2026-11-04T10:29:29.874Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-04T10:31:04.458Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af58a035f810d9345a032be"
+	},
+	"title": "aku bingung bang",
+	"content": "<p><br></p>",
+	"notebookId": {
+		"$oid": "6aedc28c37f7d32470c6e3c4"
+	},
+	"createdAt": {
+		"$date": "2026-11-12T09:42:27.581Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-12T09:42:35.983Z"
+	},
+	"__v": 0
+},
+{
+	"_id": {
+		"$oid": "6af6bd4a6115ba0bc4edf60a"
+	},
+	"title": "Hebat Mantap",
+	"content": "<p>jnbnwrknwrbnwrbknkwrblknkwrbklnwrbnkwrklnrblknrklnwrklnwrlknwrlnkrnklwrlwrnkwr v fnleflnqefnjlqnjlqnjlrnjlrnjlrnjrjrqjrljrnjrnjlrwlnjrnjrgnrwnljwrjr</p><p><br></p>",
+	"notebookId": {
+		"$oid": "6af673965f810d9345a032bf"
+	},
+	"createdAt": {
+		"$date": "2026-11-13T07:33:30.53Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-13T07:43:02.587Z"
+	},
+	"__v": 0
+}]
+
