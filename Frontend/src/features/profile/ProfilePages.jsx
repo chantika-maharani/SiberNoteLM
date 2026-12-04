@@ -78,6 +78,7 @@ export function ProfilePage({
         onBrandClick={onBack}
         onEditProfile={onEditProfile}
         profile={profile}
+        showProfileMenu={false}
       />
       <main className="auth">
         <h1>Profil</h1>
