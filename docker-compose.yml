@@ -35,7 +35,7 @@ services:
       dockerfile: Dockerfile
       args:
         # URL backend yang bisa diakses dari browser (bukan dari dalam container)
-        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080}
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-https://api.sibernotelm.my.id}
     container_name: sibernote-frontend
     restart: unless-stopped
     ports:
