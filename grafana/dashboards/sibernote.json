@@ -831,7 +831,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum by (level) (count_over_time({container=\"sibernote-backend\"} | json level | level=~\"info|warn|error|fatal\" [$__interval]))",
+          "expr": "sum by (level) (count_over_time({container=\"sibernote-backend\"} [$__interval]))",
           "legendFormat": "{{level}}",
           "refId": "A"
         }
@@ -862,13 +862,13 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json level | level=\"error\" [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\"} |= `\"level\":50` [$__range]))",
           "legendFormat": "Error",
           "refId": "A"
         },
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "sum(count_over_time({container=\"sibernote-backend\"} | json level | level=\"fatal\" [$__range]))",
+          "expr": "sum(count_over_time({container=\"sibernote-backend\"} |= `\"level\":60` [$__range]))",
           "legendFormat": "Fatal",
           "refId": "B"
         }
@@ -895,7 +895,7 @@
       "targets": [
         {
           "datasource": { "type": "loki", "uid": "P8E80F9AEF21F6940" },
-          "expr": "{container=\"sibernote-backend\"} | json level | level=~\"error|fatal\"",
+          "expr": "{container=\"sibernote-backend\"} |= `\"level\":50`",
           "legendFormat": "",
           "refId": "A"
         }
