@@ -138,8 +138,9 @@ export function LandingPage({ onNavigateLogin, onNavigateRegister }) {
       {/* Skenario 1: Header Landing Page */}
       <header className="landing-header">
         <div className="landing-header-inner">
-          <div className="logo">
+          <div className="landing-brand">
             <BrandLogo />
+            <span className="landing-brand-name">SiberNoteLM</span>
           </div>
           <nav className="landing-nav-actions" aria-label="Autentikasi">
             <button

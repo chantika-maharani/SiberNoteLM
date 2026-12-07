@@ -3251,19 +3251,38 @@ chat-menu-btn:hover {
 }
 
 .landing-header-inner {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 16px 24px;
+  width: 100%;
+  padding: 16px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
 }
 
-.landing-nav-actions {
+.landing-brand {
   display: flex;
   align-items: center;
   gap: 12px;
+  color: var(--text);
+}
+
+.landing-brand svg {
+  display: block;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+}
+
+.landing-brand-name {
+  font-size: 1.8rem;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.landing-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 /* Tombol Aksi */
@@ -3271,9 +3290,9 @@ chat-menu-btn:hover {
   background: transparent;
   color: var(--landing-text);
   border: 1.5px solid var(--logo-blue-light);
-  padding: 8px 22px;
+  padding: 8px 26px;
   border-radius: 999px;
-  font-size: 0.95rem;
+  font-size: 1.1rem;
   font-weight: 500;
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s;
@@ -3288,9 +3307,9 @@ chat-menu-btn:hover {
   background-color: var(--logo-blue-light);
   color: #ffffff;
   border: 1.5px solid var(--logo-blue-light);
-  padding: 8px 24px;
+  padding: 8px 26px;
   border-radius: 999px;
-  font-size: 0.95rem;
+  font-size: 1.1rem;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s;
