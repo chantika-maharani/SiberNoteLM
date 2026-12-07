@@ -249,36 +249,3 @@ Repositori sudah dilengkapi `Dockerfile` (*multi-stage build* Node 20 Alpine $\r
 1. Atur `VITE_API_BASE_URL` pada environment build ke URL HTTPS backend production.
 2. Jalankan `npm ci && npm run build`.
 3. Unggah isi folder `dist/` ke web server (Nginx/Vercel/Netlify) dengan aturan *fallback* seluruh rute ke `index.html`.
-
-### C. Prosedur Rollback (Jika Rilis `1.0.0` Bermasalah)
-* **Otoritas Keputusan:** Project Manager (PM) bersama Lead Frontend.
-* **Notifikasi Pengguna:** Pengumuman pemeliharaan disampaikan melalui grup koordinasi pengguna/kelas.
-* **Langkah Teknis:**
-  1. Checkout tag versi stabil sebelumnya (`v0.4.0`):
-     ```bash
-     git fetch --tags
-     git checkout v0.4.0
-     ```
-  2. Jika menggunakan Docker, build ulang dan ganti container aktif:
-     ```bash
-     docker build --build-arg VITE_API_BASE_URL=/api -t sibernotelm-frontend:0.4.0 .
-     docker stop sibernotelm-fe && docker rm sibernotelm-fe
-     docker run -d --name sibernotelm-fe -p 80:80 --restart unless-stopped sibernotelm-frontend:0.4.0
-     ```
-  3. **Dampak Basis Data:** Tidak ada perubahan skema database dari sisi frontend; seluruh data notebook, chat, sumber, dan catatan pengguna tetap aman di server backend.
-
-### D. Changelog
-
-* **`1.0.0` (Rilis Production / Serah Terima)**
-  * Refactor penuh ke arsitektur modular (`components/ui`, `features`, `hooks`, `pages`, `utils`).
-  * Penambahan fitur *Flashcard* (buat & putar kartu belajar dari sumber) dan pembelajaran terstruktur per bab.
-  * Halaman manajemen profil lengkap (lihat profil, ubah username, ubah password, dan upload avatar JPG).
-  * Penambahan konfigurasi kontainerisasi production (`Dockerfile` multi-stage & `nginx.conf`).
-* **`0.4.0`**
-  * Implementasi ruang kerja tiga panel (*Sumber*, *Chat AI*, *Catatan*) dengan sitasi interaktif `[1]` dan editor catatan *auto-save*.
-* **`0.3.0`**
-  * Fitur unggah sumber dokumen (`PDF`, `PPTX`, `DOCX`, `TXT`) dengan *drag-and-drop*, *polling* status ekstraksi OCR, dan pratinjau halaman.
-* **`0.2.0`**
-  * Halaman Dashboard Notebook dengan pencarian, pengurutan, *pagination* server-side, *pin*, buat, ganti nama, dan hapus catatan.
-* **`0.1.0`**
-  * Rilis awal: Landing Page, Register, Login, Logout, dan pemulihan sesi otomatis via `refreshToken`.
