@@ -189,16 +189,33 @@ const parseAndValidate = (
     raw: string,
     docs: TocDocument[],
 ): ParsedChapter[] => {
-    const parsed = JSON.parse(raw) as unknown[]
+    const parsed = JSON.parse(raw) as unknown
 
-    if (!Array.isArray(parsed) || parsed.length === 0) {
+    // AIport/DeepSeek kadang return object wrapper { chapters: [...] } atau { toc: [...] }
+    // alih-alih langsung array — unwrap kalau perlu
+    let items: unknown[]
+    if (Array.isArray(parsed)) {
+        items = parsed
+    } else if (typeof parsed === "object" && parsed !== null) {
+        const obj = parsed as Record<string, unknown>
+        const arrayVal = Object.values(obj).find((v) => Array.isArray(v))
+        if (arrayVal) {
+            items = arrayVal as unknown[]
+        } else {
+            throw new Error("Response bukan array atau kosong")
+        }
+    } else {
+        throw new Error("Response bukan array atau kosong")
+    }
+
+    if (items.length === 0) {
         throw new Error("Response bukan array atau kosong")
     }
 
     const docTitleToId = new Map(docs.map((d) => [d.documentTitle, d.documentId]))
     const isMultiDoc = docs.length > 1
 
-    return parsed.map((item, i) => {
+    return items.map((item, i) => {
         if (typeof item !== "object" || item === null) {
             throw new Error(`Item ke-${i} bukan object`)
         }
@@ -359,6 +376,40 @@ const generateContentWithRetry = async (
 }
 
 /**
+ * Strip <think>...</think> block dari DeepSeek reasoning model,
+ * lalu ekstrak JSON array atau object pertama dari string response.
+ */
+const extractJSON = (raw: string): string => {
+    // Hapus blok <think>...</think>
+    const stripped = raw.replace(/<think>[\s\S]*?<\/think>/gi, "").trim()
+
+    // Cari posisi awal JSON array atau object
+    const arrayStart = stripped.indexOf("[")
+    const objectStart = stripped.indexOf("{")
+
+    let start = -1
+    if (arrayStart === -1 && objectStart === -1) return stripped
+    if (arrayStart === -1) start = objectStart
+    else if (objectStart === -1) start = arrayStart
+    else start = Math.min(arrayStart, objectStart)
+
+    // Cari posisi akhir yang sesuai
+    const openChar = stripped[start]
+    const closeChar = openChar === "[" ? "]" : "}"
+    let depth = 0
+    let end = -1
+    for (let i = start; i < stripped.length; i++) {
+        if (stripped[i] === openChar) depth++
+        else if (stripped[i] === closeChar) {
+            depth--
+            if (depth === 0) { end = i; break }
+        }
+    }
+
+    return end === -1 ? stripped.slice(start) : stripped.slice(start, end + 1)
+}
+
+/**
  * Generate ToC via AIport (OpenAI-compatible endpoint).
  *
  * Gunakan ini jika Gemini sedang limit/down.
@@ -386,7 +437,6 @@ const generateTocContentViaAIport = async (prompt: string): Promise<string> => {
         body: JSON.stringify({
             model: AIPORT_TOC_MODEL_NAME,
             messages: [{ role: "user", content: prompt }],
-            response_format: { type: "json_object" },
         }),
     })
 
@@ -415,7 +465,10 @@ const generateTocContentViaAIport = async (prompt: string): Promise<string> => {
         usage?: object
     }
 
-    const text = data.choices[0]?.message?.content ?? ""
+    const raw = data.choices[0]?.message?.content ?? ""
+    // Strip <think>...</think> block dari DeepSeek reasoning model
+    // lalu ambil JSON array/object pertama yang ditemukan
+    const text = extractJSON(raw)
     tocServiceLogger.info(
         {
             event: "ai.generation.completed",
